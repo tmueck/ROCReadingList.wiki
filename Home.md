@@ -6,8 +6,6 @@ What is a **ROCer**?
 - a developer with a science, engineering, music, history or other background, not just plain-old coding.
 - someone a cut above the rest
 
-Find out more about Resource-Oriented Computing and NetKernel. 
-
 ###Basics
 
 - [**Resource Oriented Computing in a nutshell**](http://docs.netkernel.org/book/view/book:roc:guide/doc:roc:nutshell)
