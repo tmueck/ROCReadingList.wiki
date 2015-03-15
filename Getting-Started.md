@@ -1,19 +1,29 @@
+###Basics
+
+***
+
 - [Resource Oriented Computing in a nutshell](http://docs.netkernel.org/book/view/book:roc:guide/doc:roc:nutshell)
 
 - [Tutorials and video guide] (http://docs.netkernel.org/book/view/book:tutorial:guide/doc:tutorial:title)
 
 ### White Papers
 
+***
+
 - [Enterprise Software Systems at Web-scale](http://resources.1060research.com/docs/2014/NetKernel-ROC-Value-Proposition-v1.2.pdf) Extending the Useful Life of Software for Lasting Value  
 by 1060 Research 
 
 ### Blogs
+
+***
 
 - [Durable Scope] (http://durablescope.blogspot.com) Blog by Tony Butterfield
 
 - [Practical NetKernel](http://practical-netkernel.blogspot.com) Blog by Tom Geudens
 
 ### Published Articles
+
+***
 
 - [Turning APIs into Resources](http://theprosegarden.com/contents-of-recent-issues/#01-15)  
 Tom Geudens, PragPub Magazine, Jan 2015
@@ -25,6 +35,8 @@ Ron Hitchens, PragPub Magazine, Dec 2014
 Tom Geudens, PragPub Magazine, Dec 2014
 
 ### Books
+
+***
 
 [Resource-Oriented Computing with NetKernel: Taking REST Ideas to the Next Level](http://www.amazon.com/Resource-Oriented-Computing-NetKernel-Taking-Ideas/dp/1449322522)  
 Tom Geudens, O'Reilly, 2012  
