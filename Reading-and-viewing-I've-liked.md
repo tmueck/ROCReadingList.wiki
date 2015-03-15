@@ -9,6 +9,8 @@ William Kent
 - [The Pillars of Computation Theory] (http://www.springer.com/computer/theoretical+computer+science/book/978-0-387-09638-4) State, Encoding, Nondeterminism  
 Arnold Rosenberg, Springer, 2010
 
+- [The Hitchhikers Guide to the Galaxy Episode 1](https://youtu.be/tTNuldPhP20)
+
 - [Programming and scaling] (http://www.tele-task.de/archive/video/flash/14029/?goback=%2Egmr_78256%2Egde_78256_member_262128457)  
 Dr. Alan Kay lecture at the Hasso-Plattner-Institute in Potsdam﻿
 
