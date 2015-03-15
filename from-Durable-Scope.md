@@ -1,4 +1,4 @@
-##[**Durable Scope**] (http://durablescope.blogspot.com)  
+[**Durable Scope**] (http://durablescope.blogspot.com)  
 by Tony Butterfield  
 - [Visualizer, Time Machine Debugging] (http://durablescope.blogspot.co.at/2011/08/visualizer-time-machine-debugging_05.html)
 - [Mindmap of Netkernel] (http://durablescope.blogspot.co.at/2012/08/mindmap-of-netkernel-universe.html)
