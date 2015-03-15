@@ -1,8 +1,8 @@
-###What is a **ROCer**?
-
-**Definition** 
-
-"a fearless coder/developer who wants to discover completely new ways of doing things." 
+"What makes us innovative? In many cases, it is an almost overwhelming level of dissatisfaction with current state of the world." (Tim Kastelle)  
+What is a ROCer?   
+- fearless coder/developer who wants to discover completely new ways of doing things
+what motives a ROCer?  
+an almost overwhelming level of dissatisfaction with current state of software development
 
 ###Basics
 
