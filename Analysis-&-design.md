@@ -3,7 +3,7 @@ Writing an app for a game of Tic-Tac-Toe in Test-driven-development mode and the
 - TDD is a Constraints-first approach to defining the problem.
 - ROC is a Constraints-last approach to defining the problem.
 
-- [Part 1](http://wiki.netkernel.org/wink/wiki/NetKernel/News/3/34/August_24th_2012#Resource_Oriented_Analysis_and_Design_-_Part_1)
+- [Part 1](http://wiki.netkernel.org/wink/wiki/NetKernel/News/3/34/August_24th_2012#Resource_Oriented_Analysis_and_Design_-_Part_1)  
 - [Part 2](http://wiki.netkernel.org/wink/wiki/NetKernel/News/3/35/August_31st_2012#Resource_Oriented_Analysis_and_Design_-_Part_2) 
 - [Part 3](http://wiki.netkernel.org/wink/wiki/NetKernel/News/3/36/September_7th_2012#Resource_Oriented_Analysis_and_Design_-_Part_3)
 - [Part 4](http://wiki.netkernel.org/wink/wiki/NetKernel/News/3/37/September_14th_2012#Resource_Oriented_Analysis_and_Design_-_Part_4)
