@@ -14,7 +14,7 @@ by 1060 Research
 with selected posts
 
 [**Durable Scope**] (http://durablescope.blogspot.com)  
-by Tony Butterfield
+by Tony Butterfield  
 - [Mindmap of Netkernel] (http://durablescope.blogspot.co.at/2012/08/mindmap-of-netkernel-universe.html)
 - 
 
@@ -23,6 +23,9 @@ by Tony Butterfield
 by Tom Geudens  
 - [back to the beginning ... unit testing] (http://practical-netkernel.blogspot.co.at/2013/12/back-to-beginning-unit-test.html) 
 - [back to the beginning ... mapper pattern] (http://practical-netkernel.blogspot.co.at/2013/11/back-to-beginning-mapper-pattern.html)
+- [different fulcrum ports] (http://practical-netkernel.blogspot.co.at/2012/06/different-fulcrum-ports.html) 
+- [outside the comfort zone](http://practical-netkernel.blogspot.co.at/2012/06/outside-comfort-zone.html)
+- [cache makes NetKernel go round] (http://practical-netkernel.blogspot.co.at/2012/06/cache-makes-netkernel-go-round.html)
 
 ### Published Articles
 
@@ -65,6 +68,7 @@ Table of Contents
 - Resource-Oriented Architectures
 - Data-Driven Applications
 - Applied Resource-Oriented Architecture
+- Conclusion
 
 ***
 
