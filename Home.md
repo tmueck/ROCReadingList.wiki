@@ -42,6 +42,6 @@ An illustration of Cantor's diagonal argument (in base 2) for the existence of u
 
 ![](http://upload.wikimedia.org/wikipedia/commons/b/b7/Diagonal_argument_01_svg.svg)
 
-**Six degrees of freedom (6DoF)**  
+**Six degrees of freedom (6DoF)**  an important basic concept in engineering and physics
 > refers to the freedom of movement of a rigid body in three-dimensional space. Specifically, the body is free to move forward/backward, up/down, left/right (translation in three perpendicular axes) combined with rotation about three perpendicular axes, often termed pitch, yaw, and roll.
 ![](http://upload.wikimedia.org/wikipedia/commons/f/fa/6DOF_en.jpg)
