@@ -1,7 +1,7 @@
 What is a **ROCer**?
-- a person in the know who just gets it
+
 - a thinking coder with a background in science, engineering, music, history...
-- someone a cut above the rest
+- a person in the know and a cut above the rest
 
 ###Basics
 
