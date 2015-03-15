@@ -10,3 +10,6 @@ Ron Hitchens, PragPub Magazine, Dec 2014
 
 - [Introducing Resource Oriented Computing] (http://theprosegarden.com/contents-of-recent-issues/#12-14) There’s a program that's been running for 25 years, that scales like nobody’s business, and that’s based on open protocols. Can your code measure up to that?  
 Tom Geudens, PragPub Magazine, Dec 2014
+
+- [Resource-Oriented Computing with NetKernel: Taking REST Ideas to the Next Level](http://www.amazon.com/Resource-Oriented-Computing-NetKernel-Taking-Ideas/dp/1449322522)  
+Tom Geudens, O'Reilly, 2012
