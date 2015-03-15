@@ -15,7 +15,7 @@ with selected posts
 
 [**Durable Scope**] (http://durablescope.blogspot.com)  
 by Tony Butterfield  
-- Mindmap of Netkernel] (http://durablescope.blogspot.co.at/2012/08/mindmap-of-netkernel-universe.html)
+- [Mindmap of Netkernel] (http://durablescope.blogspot.co.at/2012/08/mindmap-of-netkernel-universe.html)
 
 
 [**Practical NetKernel**](http://practical-netkernel.blogspot.com)  
