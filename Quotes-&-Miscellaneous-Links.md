@@ -12,7 +12,6 @@ Dr. Alan Kay lecture at the Hasso-Plattner-Institute in Potsdam﻿
 thousands of slaves.  
 _Dr. Alan Kay, Father of OO Programming_  
 
-
 > In order to handle large systems over time, there needs to be a high level description of information...a language which allows the uniform representation of information. Algo- rithms is one type of information that has to do with computations, but there are other
 types.  
 ...Computations need not be arranged in programs; they must be information, standing
