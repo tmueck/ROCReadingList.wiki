@@ -25,6 +25,10 @@ by Tom Geudens
 In IT a lot of fuss is made these days around testing and logging. The former is used to avoid introducing bugs into software and the latter is used to be able to find the inevitable bugs that are introduced into software. ...
 - [Back to the beginning ... mapper pattern] (http://practical-netkernel.blogspot.co.at/2013/11/back-to-beginning-mapper-pattern.html)
 - [Back to the beginning ... a library module] (http://practical-netkernel.blogspot.co.at/2014/10/back-to-beginning-library-module.html)
+- [Back to the beginning ... context](http://practical-netkernel.blogspot.co.at/2014/01/back-to-beginning-context.html)
+- [Back to the beginning ... construct](http://practical-netkernel.blogspot.co.at/2014/03/back-to-beginning-construct.html)
+-[Back to the beginning ... XML recursion language](http://practical-netkernel.blogspot.co.at/2014/05/back-to-beginning-xml-recursion-language.html)
+
 - [Different fulcrum ports] (http://practical-netkernel.blogspot.co.at/2012/06/different-fulcrum-ports.html) 
 - [Outside the comfort zone](http://practical-netkernel.blogspot.co.at/2012/06/outside-comfort-zone.html)    
 One of the first things that I liked in NetKernel was that I could easily create applications and make them accessible on the intranet/internet without knowing a whole lot about webserver deployment, jar and war, web.xml, ... I still don't. I come from a system administrator background. 
