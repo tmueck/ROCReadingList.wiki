@@ -1,6 +1,9 @@
 - [Mechanics of Solids, Planar Rigid Body] (https://youtu.be/whB7IX3NQpg)  
 Prof. M.S. Siva Kumar, Department of Applied Mechanics, India Institute of Technology, Madras  
-> **Degrees of freedom** each of a number of independently variable factors affecting the range of states in which a system may exist, in particular.  
+
+>**Degrees of freedom** In mechanics, the degree of freedom (DOF) of a mechanical system is the number of independent parameters that define its configuration.
+![](http://upload.wikimedia.org/wikipedia/commons/8/88/Brosen_shipsmovemensonthewave.svg)
+
 _This video introduces "degrees of freedom", a concept ubiquitous in science & engineering, very common in Resource-Oriented Computing, however not prevalent in traditional software development (perhaps because computer science is a very young field)_
 
 - [Flatland, A Romance of Many Dimensions] (http://www.eldritchpress.org/eaa/FL.HTM)  
