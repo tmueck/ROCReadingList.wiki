@@ -1,5 +1,3 @@
-## Microservices
-
 - [Microservices is not the Answer] (http://theprosegarden.com/contents-of-recent-issues/#12-14)
 Microservices has the right idea. It just doesn’t take it far enough.  
 Brian Sletten, PragPub Magazine, Dec 2014
