@@ -13,3 +13,10 @@ Tony Butterfield, Durable Scope
 
 - [Service-Oriented Development on NetKernel.] (http://www.cloudcomputingexpo.com/node/80883) Patterns, Processes & Products to Reduce System Complexity  
 Dr. Peter Rodgers, CloudComputing Expo, 2005 (slide 4: "Micro-web-services")
+
+- [Resource Oriented Architecture](http://www.soainstitute.org/resources/articles/resource-oriented-architecture)  
+Jeremy Deane, SOAInstitute.org
+
+- [REST for Java developers Part 3: NetKernel](http://www.javaworld.com/article/2077983/soa/scripting-jvm-languages-rest-for-java-developers-part-3-netkernel.html)
+A next-generation environment where SOA meets multi-core  
+Brian Sletten, JavaWorld.com
