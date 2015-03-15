@@ -1,7 +1,3 @@
-- [Mechanics of Solids, Planar Rigid Body] (https://youtu.be/whB7IX3NQpg)  
-Prof. M.S. Siva Kumar, Department of Applied Mechanics, India Institute of Technology, Madras    
-_This video introduces "degrees of freedom", a concept ubiquitous in science & engineering, very common in Resource-Oriented Computing, however not prevalent in traditional software development (perhaps because computer science is a very young field)_
-
 - [Flatland, A Romance of Many Dimensions] (http://www.eldritchpress.org/eaa/FL.HTM)  
 Edwin Abbott Abbott, Second Edition, 1884
 
@@ -17,3 +13,8 @@ Arnold Rosenberg, Springer, 2010
 Dr. Alan Kay lecture at the Hasso-Plattner-Institute in Potsdam﻿
 
 - [The UNIX Operating System](https://youtu.be/tc4ROCJYbm0) (AT&T Archives)
+
+- [Mechanics of Solids, Planar Rigid Body] (https://youtu.be/whB7IX3NQpg)  
+Prof. M.S. Siva Kumar, Department of Applied Mechanics, India Institute of Technology, Madras    
+
+_This video introduces "degrees of freedom", a concept ubiquitous in science & engineering, very common in Resource-Oriented Computing, however not prevalent in traditional software development (perhaps because computer science is a very young field)_
