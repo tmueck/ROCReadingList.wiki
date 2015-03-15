@@ -20,7 +20,8 @@ by Tony Butterfield
 
 [**Practical NetKernel**](http://practical-netkernel.blogspot.com)  
 by Tom Geudens  
-- [Back to the beginning ... unit testing] (http://practical-netkernel.blogspot.co.at/2013/12/back-to-beginning-unit-test.html) 
+- [Back to the beginning ... unit testing] (http://practical-netkernel.blogspot.co.at/2013/12/back-to-beginning-unit-test.html)    
+In IT a lot of fuss is made these days around testing and logging. The former is used to avoid introducing bugs into software and the latter is used to be able to find the inevitable bugs that are introduced into software. ...
 - [Back to the beginning ... mapper pattern] (http://practical-netkernel.blogspot.co.at/2013/11/back-to-beginning-mapper-pattern.html)
 - [Different fulcrum ports] (http://practical-netkernel.blogspot.co.at/2012/06/different-fulcrum-ports.html) 
 - [Outside the comfort zone](http://practical-netkernel.blogspot.co.at/2012/06/outside-comfort-zone.html)    
