@@ -1,3 +1,6 @@
+- [Warning: Software Startups are Not as Easy as Everyone Says]  (http://www.softwarebyrob.com/2007/11/06/why-starting-a-software-company-is-not-as-easy-as-everyone-tells-you-and-why-facebook-apps-are-crap/)  
+Software by Rob, Lessons Learned by Solo Entrepreneur
+
 - [Flatland, A Romance of Many Dimensions] (http://www.eldritchpress.org/eaa/FL.HTM)  
 Edwin Abbott Abbott, Second Edition, 1884
 
