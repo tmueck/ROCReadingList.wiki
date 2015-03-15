@@ -1,29 +1,33 @@
 ###Basics
 
-- [Resource Oriented Computing in a nutshell](http://docs.netkernel.org/book/view/book:roc:guide/doc:roc:nutshell)
+- [**Resource Oriented Computing in a nutshell**](http://docs.netkernel.org/book/view/book:roc:guide/doc:roc:nutshell)
 
-- [Tutorials and video guide] (http://docs.netkernel.org/book/view/book:tutorial:guide/doc:tutorial:title)
+- [**Tutorials and video guide**] (http://docs.netkernel.org/book/view/book:tutorial:guide/doc:tutorial:title)
 
 ### White Papers
 
-- [Enterprise Software Systems at Web-scale](http://resources.1060research.com/docs/2014/NetKernel-ROC-Value-Proposition-v1.2.pdf) Extending the Useful Life of Software for Lasting Value  
+- [**Enterprise Software Systems at Web-scale**](http://resources.1060research.com/docs/2014/NetKernel-ROC-Value-Proposition-v1.2.pdf)  
+Extending the Useful Life of Software for Lasting Value  
 by 1060 Research 
 
 ### Blogs
 
-- [Durable Scope] (http://durablescope.blogspot.com) Blog by Tony Butterfield
+- [Durable Scope] (http://durablescope.blogspot.com)  
+by Tony Butterfield
 
-- [Practical NetKernel](http://practical-netkernel.blogspot.com) Blog by Tom Geudens
+- [Practical NetKernel](http://practical-netkernel.blogspot.com)  
+by Tom Geudens
 
 ### Published Articles
 
-- [Turning APIs into Resources](http://theprosegarden.com/contents-of-recent-issues/#01-15)  
+- [**Turning APIs into Resources**](http://theprosegarden.com/contents-of-recent-issues/#01-15)  
 Tom Geudens, PragPub Magazine, Jan 2015
 
-- [Your Object Model Sucks] (http://theprosegarden.com/contents-of-recent-issues/#12-14) The big idea in Object-Oriented Programming was always messaging, not objects or classes. Resource-Oriented Programming gets that right.  
+- [**Your Object Model Sucks**] (http://theprosegarden.com/contents-of-recent-issues/#12-14)  
+The big idea in Object-Oriented Programming was always messaging, not objects or classes. Resource-Oriented Programming gets that right.  
 Ron Hitchens, PragPub Magazine, Dec 2014
 
-- [Introducing Resource Oriented Computing] (http://theprosegarden.com/contents-of-recent-issues/#12-14) There’s a program that's been running for 25 years, that scales like nobody’s business, and that’s based on open protocols. Can your code measure up to that?  
+- [**Introducing Resource Oriented Computing**] (http://theprosegarden.com/contents-of-recent-issues/#12-14) There’s a program that's been running for 25 years, that scales like nobody’s business, and that’s based on open protocols. Can your code measure up to that?  
 Tom Geudens, PragPub Magazine, Dec 2014
 
 ### Books
