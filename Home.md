@@ -17,3 +17,6 @@ Tom Geudens, O'Reilly, 2012
 - [Chapter 5. Resource-Oriented Architectures: Being “In the Web”](http://shop.oreilly.com/product/9780596517984.do) in: Beautiful Architecture, Leading Thinkers Reveal the Hidden Beauty in Software Design
 Diomidis Spinellis , Georgios Gousios, editors.  
 Brian Sletten, O’Reilly, 2009  
+
+- [Resource-Oriented Architecture Patterns for Webs of Data] (http://www.amazon.com/Resource-Oriented-Architecture-Patterns-Synthesis-Lectures/dp/1608459500) (Synthesis Lectures on the Semantic Web: Theory and Technology)  
+Brian Sletten, Morgan & Claypool, 2013
