@@ -33,7 +33,7 @@ on their own, allowing the user to mix them at will, just like with any other ty
 
 [**Arnold Rosenberg, The "Big-Ideas" Computation Theory Course for the Undergraduate**] (http://people.cs.umass.edu/~rsnbrg/teach-eatcs.pdf)
 > 
-every major result in elementary Computation Theory—the portion of the Theory that every com- puter scientist should have in his/her conceptual kitbag—refers in some funda- mental way to one or more of three conceptual “pillars” — **State, Encoding, and Nondeterminism**
+every major result in elementary Computation Theory—the portion of the Theory that every computer scientist should have in his/her conceptual kitbag—refers in some fundamental way to one or more of **three conceptual “pillars” — State, Encoding, and Nondeterminism**
 
 
 
