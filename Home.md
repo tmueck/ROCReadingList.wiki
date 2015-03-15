@@ -36,13 +36,12 @@ on their own, allowing the user to mix them at will, just like with any other ty
 every major result in elementary Computation Theory—the portion of the Theory that every computer scientist should have in his/her conceptual kitbag—refers in some fundamental way to one or more of **three conceptual “pillars” — State, Encoding, and Nondeterminism**
 
 
-
-**Six degrees of freedom (6DoF)**  
-> refers to the freedom of movement of a rigid body in three-dimensional space. Specifically, the body is free to move forward/backward, up/down, left/right (translation in three perpendicular axes) combined with rotation about three perpendicular axes, often termed pitch, yaw, and roll.
-![](http://upload.wikimedia.org/wikipedia/commons/f/fa/6DOF_en.jpg)
-
-**Cantor's Diagonal Argument** (http://en.wikipedia.org/wiki/Cantor's_diagonal_argument) Wikipedia
+[**Cantor's Diagonal Argument**] (http://en.wikipedia.org/wiki/Cantor's_diagonal_argument) Wikipedia
 > demonstrates a powerful and general technique that has since been used in a wide range of proofs, also known as diagonal arguments by analogy with the argument used in this proof. The most famous examples are perhaps Russell's paradox, the first of Gödel's incompleteness theorems, and Turing's answer to the Entscheidungsproblem.  
 An illustration of Cantor's diagonal argument (in base 2) for the existence of uncountable sets. The sequence at the bottom cannot occur anywhere in the enumeration of sequences above.  
 
 ![](http://upload.wikimedia.org/wikipedia/commons/b/b7/Diagonal_argument_01_svg.svg)
+
+**Six degrees of freedom (6DoF)**  
+> refers to the freedom of movement of a rigid body in three-dimensional space. Specifically, the body is free to move forward/backward, up/down, left/right (translation in three perpendicular axes) combined with rotation about three perpendicular axes, often termed pitch, yaw, and roll.
+![](http://upload.wikimedia.org/wikipedia/commons/f/fa/6DOF_en.jpg)
