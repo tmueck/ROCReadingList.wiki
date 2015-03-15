@@ -10,10 +10,12 @@
 Extending the Useful Life of Software for Lasting Value  
 by 1060 Research 
 
-### Blogs
+### Blogs  
+with selected posts
 
 [**Durable Scope**] (http://durablescope.blogspot.com)  
 by Tony Butterfield
+- [Mindmap of Netkernel] (http://durablescope.blogspot.co.at/2012/08/mindmap-of-netkernel-universe.html)
 
 
 [**Practical NetKernel**](http://practical-netkernel.blogspot.com)  
