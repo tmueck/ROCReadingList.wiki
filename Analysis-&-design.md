@@ -1,9 +1,12 @@
-- Part 1 NetKernel News, Volume 3, Issue 34  
-- Part 2 Netkernel News, Volume 3, Issue 36
-- Part 3 NetKernel News, Volume 3, Issue 36
-- Part 4 Netkernel News, Volume 3, Issue 37
-- Part 5 NetKernel News, Volume 3, Issue 38
-- Part 6 NetKernel News, Volume 3, Issue 39
-- Part 7 NetKernel News, Volume 3, Issue 40
-- Part 8 NetKernel News, Volume 3, Issue 41
-- Part 9 NetKernel News, Volume 3, Issue 42
+![](http://resources.1060research.com/img/wiki/2012/08/ttt-game.png)
+Writing an app for a game of Tic-Tac-Toe in Test-driven-development mode and then in ROC mode. 
+
+- [Part 1](http://wiki.netkernel.org/wink/wiki/NetKernel/News/3/34/August_24th_2012#Resource_Oriented_Analysis_and_Design_-_Part_1) 
+- [Part 2](http://wiki.netkernel.org/wink/wiki/NetKernel/News/3/35/August_31st_2012#Resource_Oriented_Analysis_and_Design_-_Part_2) 
+- [Part 3](http://wiki.netkernel.org/wink/wiki/NetKernel/News/3/36/September_7th_2012#Resource_Oriented_Analysis_and_Design_-_Part_3)
+- [Part 4](http://wiki.netkernel.org/wink/wiki/NetKernel/News/3/37/September_14th_2012#Resource_Oriented_Analysis_and_Design_-_Part_4)
+- [Part 5](http://wiki.netkernel.org/wink/wiki/NetKernel/News/3/38/September_21st_2012#Resource_Oriented_Analysis_and_Design_-_Part_5)
+- [Part 6](http://wiki.netkernel.org/wink/wiki/NetKernel/News/3/39/September_28th_2012#Resource_Oriented_Analysis_and_Design_-_Part_6) 
+- [Part 7](http://wiki.netkernel.org/wink/wiki/NetKernel/News/3/40/October_5th_2012#Resource_Oriented_Analysis_and_Design_-_Part_7) 
+- [Part 8](http://wiki.netkernel.org/wink/wiki/NetKernel/News/3/41/October_12th_2012#Resource_Oriented_Analysis_and_Design_-_Part_8) 
+- [Part 9](http://wiki.netkernel.org/wink/wiki/NetKernel/News/3/42/October_19th_2012#Resource_Oriented_Analysis_and_Design_-_Part_9) 
