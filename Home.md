@@ -17,4 +17,3 @@ Tom Geudens, O'Reilly, 2012
 - [Chapter 5. Resource-Oriented Architectures: Being “In the Web”](http://shop.oreilly.com/product/9780596517984.do) in: Beautiful Architecture, Leading Thinkers Reveal the Hidden Beauty in Software Design
 Diomidis Spinellis , Georgios Gousios, editors.  
 Brian Sletten, O’Reilly, 2009  
-![](http://akamaicovers.oreilly.com/images/9780596517984/cat.gif)
