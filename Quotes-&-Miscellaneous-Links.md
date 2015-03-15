@@ -5,6 +5,7 @@ Dr. Alan Kay lecture at the Hasso-Plattner-Institute in Potsdam﻿
 
 - [The UNIX Operating System](https://youtu.be/tc4ROCJYbm0) (AT&T Archives)
 
+### Quotes
 > Most software today is very much like an Egyptian pyramid with millions of bricks piled on top of each other, with no structural integrity, but just done by brute force and
 thousands of slaves.  
 
