@@ -1,6 +1,5 @@
 - Resource-Oriented Analysis and Design  
 Peter Rodgers, PhD  
-
 - Part 1 NetKernel News, Volume 3, Issue 34  
 - Part 2 Netkernel News, Volume 3, Issue 36
 - Part 3 NetKernel News, Volume 3, Issue 36
