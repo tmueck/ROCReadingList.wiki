@@ -31,14 +31,14 @@ on their own, allowing the user to mix them at will, just like with any other ty
 [**Robert Cecil Martin, aka “Uncle Bob”**] (http://www.objectmentor.com/omTeam/martin_r.html)
 > This software transformation, whatever it is, is coming. It must come; because we simply cannot keep piling complexity upon complexity. **We need some new organizing principle that revamps the very foundations of the way we think about software** and opens up vistas that will take us into the 22nd century.  
 
-**Six degrees of freedom (6DoF)**  
-> refers to the freedom of movement of a rigid body in three-dimensional space. Specifically, the body is free to move forward/backward, up/down, left/right (translation in three perpendicular axes) combined with rotation about three perpendicular axes, often termed pitch, yaw, and roll.
-![](http://upload.wikimedia.org/wikipedia/commons/f/fa/6DOF_en.jpg)
-
-_Wikipedia_
-
 **The Three Pillars of Computation Theory** 
 > 
 every major result in elementary Computation Theory—the portion of the Theory that every com- puter scientist should have in his/her conceptual kitbag—refers in some funda- mental way to one or more of three conceptual “pillars” — **State, Encoding, and Nondeterminism**
 
 _Arnold Rosenberg_, [The "Big-Ideas" Computation Theory Course for the Undergraduate] (http://people.cs.umass.edu/~rsnbrg/teach-eatcs.pdf)
+
+**Six degrees of freedom (6DoF)**  
+> refers to the freedom of movement of a rigid body in three-dimensional space. Specifically, the body is free to move forward/backward, up/down, left/right (translation in three perpendicular axes) combined with rotation about three perpendicular axes, often termed pitch, yaw, and roll.
+![](http://upload.wikimedia.org/wikipedia/commons/f/fa/6DOF_en.jpg)
+
+_Wikipedia_
