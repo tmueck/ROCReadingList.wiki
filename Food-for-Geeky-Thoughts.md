@@ -1,3 +1,5 @@
+- [A 5-Step Technique for Producing Ideas circa 1939] (http://www.brainpickings.org/2012/05/04/a-technique-for-producing-ideas-young/) (still relevant today)
+
 - [Warning: Software Startups are Not as Easy as Everyone Says]  (http://www.softwarebyrob.com/2007/11/06/why-starting-a-software-company-is-not-as-easy-as-everyone-tells-you-and-why-facebook-apps-are-crap/)  
 Software by Rob, Lessons Learned by Solo Entrepreneur
 
