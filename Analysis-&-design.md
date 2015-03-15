@@ -1,5 +1,7 @@
-![](http://resources.1060research.com/img/wiki/2012/08/ttt-game.png)
+![](http://resources.1060research.com/img/wiki/2012/08/ttt-game.png)  
 Writing an app for a game of Tic-Tac-Toe in Test-driven-development mode and then in ROC mode. 
+
+***
 
 - [Part 1](http://wiki.netkernel.org/wink/wiki/NetKernel/News/3/34/August_24th_2012#Resource_Oriented_Analysis_and_Design_-_Part_1) 
 - [Part 2](http://wiki.netkernel.org/wink/wiki/NetKernel/News/3/35/August_31st_2012#Resource_Oriented_Analysis_and_Design_-_Part_2) 
