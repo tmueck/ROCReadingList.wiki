@@ -20,13 +20,18 @@ by Tony Butterfield
 
 [**Practical NetKernel**](http://practical-netkernel.blogspot.com)  
 by Tom Geudens  
-- [back to the beginning ... unit testing] (http://practical-netkernel.blogspot.co.at/2013/12/back-to-beginning-unit-test.html) 
-- [back to the beginning ... mapper pattern] (http://practical-netkernel.blogspot.co.at/2013/11/back-to-beginning-mapper-pattern.html)
-- [different fulcrum ports] (http://practical-netkernel.blogspot.co.at/2012/06/different-fulcrum-ports.html) 
-- [outside the comfort zone](http://practical-netkernel.blogspot.co.at/2012/06/outside-comfort-zone.html)
-- [cache makes NetKernel go round] (http://practical-netkernel.blogspot.co.at/2012/06/cache-makes-netkernel-go-round.html)
-- [the nature of ducks] (http://practical-netkernel.blogspot.co.at/2012/05/nature-of-ducks.html)
-- [logging] (http://practical-netkernel.blogspot.co.at/2012/04/logging.html)
+- [Back to the beginning ... unit testing] (http://practical-netkernel.blogspot.co.at/2013/12/back-to-beginning-unit-test.html) 
+- [Back to the beginning ... mapper pattern] (http://practical-netkernel.blogspot.co.at/2013/11/back-to-beginning-mapper-pattern.html)
+- [Different fulcrum ports] (http://practical-netkernel.blogspot.co.at/2012/06/different-fulcrum-ports.html) 
+- [Outside the comfort zone](http://practical-netkernel.blogspot.co.at/2012/06/outside-comfort-zone.html)
+- [Cache makes NetKernel go round] (http://practical-netkernel.blogspot.co.at/2012/06/cache-makes-netkernel-go-round.html)
+- [The nature of ducks] (http://practical-netkernel.blogspot.co.at/2012/05/nature-of-ducks.html)
+- [Logging] (http://practical-netkernel.blogspot.co.at/2012/04/logging.html)
+- [Scaffolding] (http://practical-netkernel.blogspot.co.at/2012/02/scaffolding.html)
+- [Time of the tree] (http://practical-netkernel.blogspot.co.at/2012/02/time-of-tree.html)
+- [Wayback machine] (http://practical-netkernel.blogspot.co.at/2012/02/time-machine.html)
+- [It is not a toy] (http://practical-netkernel.blogspot.co.at/2011/12/it-is-not-toy.html)    
+I am an old school Oracle/HPUX/Linux Administrator. I write shell scripts to automate my tasks, I know the cron-syntax to schedule them. VI(M) syntax has become second nature. ...
 
 ### Published Articles
 
