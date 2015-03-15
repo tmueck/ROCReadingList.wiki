@@ -4,7 +4,9 @@ Edwin Abbott Abbott, Second Edition, 1884
 - [Data and Reality: A Timeless Perspective on Perceiving and Managing Information in Our Imprecise World] (http://www.amazon.com/Data-Reality-Perspective-Perceiving-Information/dp/1935504215)  
 William Kent
 
-- [Savitch's Theorem] (http://rjlipton.wordpress.com/2009/04/05/savitchs-theorem/)
+- [Savitch's Theorem] (http://en.wikipedia.org/wiki/Savitch's_theorem)  
+> In computational complexity theory, Savitch's theorem, proved by Walter Savitch in 1970, gives a relationship between deterministic and non-deterministic space complexity.  
+Wikipedia
 
 - [The Pillars of Computation Theory] (http://www.springer.com/computer/theoretical+computer+science/book/978-0-387-09638-4) State, Encoding, Nondeterminism  
 Arnold Rosenberg, Springer, 2010
