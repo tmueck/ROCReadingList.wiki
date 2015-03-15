@@ -1,4 +1,4 @@
-> What makes us innovative? In many cases, it is an almost overwhelming level of dissatisfaction with current state of the world.  -- _Tim Kastelle_
+> What makes us innovative? In many cases, it is an almost overwhelming level of dissatisfaction with the current state of the world.  -- _Tim Kastelle_
 
   
 What is a ROCer?   
