@@ -1,6 +1,6 @@
 ###What is a **ROCer**?
 
-Definition: "a developer with a background in science, music, engineering, history, philosophy, mathematics, physics ... who learned to think and analyze the real world not just software."
+Definition: "a coder/developer with a background in science, music, engineering, history, philosophy, mathematics, physics ... who learned to think and analyze the real world not just software."
 
 ###Basics
 
@@ -31,3 +31,6 @@ _Terry Winograd_
 > This software transformation, whatever it is, is coming. It must come; because we simply cannot keep piling complexity upon complexity. We need some new organizing principle that revamps the very foundations of the way we think about software and opens up vistas that will take us into the 22nd century.  
 
 _Robert Cecil Martin, aka “Uncle Bob”_
+
+>**Degrees of freedom** In mechanics, the degree of freedom (DOF) of a mechanical system is the number of independent parameters that define its configuration.
+![](http://upload.wikimedia.org/wikipedia/commons/8/88/Brosen_shipsmovemensonthewave.svg)
