@@ -1,6 +1,6 @@
 **Dropbox with nCoDE** 
 - [Part 1](http://durablescope.blogspot.co.at/2011/06/dropbox-with-ncode.html) 
-- [Part 2) (http://durablescope.blogspot.co.at/2011/06/dropbox-with-ncode-part-2.html)
+- [Part 2] (http://durablescope.blogspot.co.at/2011/06/dropbox-with-ncode-part-2.html)
 - [Part 3] (http://durablescope.blogspot.co.at/2011/06/dropbox-with-ncode-part-3.html)
 
 ![](http://3.bp.blogspot.com/-FATDu8PYcj8/Te4DWkMgTwI/AAAAAAAAAEY/Yhagoc3FYdk/s1600/dropbox-prepare.png)
