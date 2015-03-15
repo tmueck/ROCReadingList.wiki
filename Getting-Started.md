@@ -16,6 +16,7 @@ with selected posts
 [**Durable Scope**] (http://durablescope.blogspot.com)  
 by Tony Butterfield
 - [Mindmap of Netkernel] (http://durablescope.blogspot.co.at/2012/08/mindmap-of-netkernel-universe.html)
+- 
 
 
 [**Practical NetKernel**](http://practical-netkernel.blogspot.com)  
@@ -56,6 +57,14 @@ Take resource-oriented computing out for a spin with this hands-on introduction 
 in: Beautiful Architecture, Leading Thinkers Reveal the Hidden Beauty in Software Design  
 Diomidis Spinellis , Georgios Gousios, editors.  
 Brian Sletten, O’Reilly, 2009  
+
+Table of Contents
+- Introduction
+- Conventional Web Services
+- The Web
+- Resource-Oriented Architectures
+- Data-Driven Applications
+- Applied Resource-Oriented Architecture
 
 ***
 
