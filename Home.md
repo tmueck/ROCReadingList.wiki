@@ -1,7 +1,6 @@
 ###What is a **ROCer**?
 
-- a thinking coder / developer with a background in science, engineering, music, history...
-- a person in the know
+Definition: "a developer with a background in science, engineering, music, history who can think in more than two dimensions."
 
 ###Basics
 
