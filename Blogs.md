@@ -1,19 +1,8 @@
-### White Papers
-
-- [**Enterprise Software Systems at Web-scale**](http://resources.1060research.com/docs/2014/NetKernel-ROC-Value-Proposition-v1.2.pdf)  
-Extending the Useful Life of Software for Lasting Value  
-by 1060 Research 
-
-### Blogs  
-with selected posts
-
-[**Durable Scope**] (http://durablescope.blogspot.com)  
+##[**Durable Scope**] (http://durablescope.blogspot.com)  
 by Tony Butterfield  
 - [Mindmap of Netkernel] (http://durablescope.blogspot.co.at/2012/08/mindmap-of-netkernel-universe.html)
 
-***
-
-[**Practical NetKernel**](http://practical-netkernel.blogspot.com)  
+##[**Practical NetKernel**](http://practical-netkernel.blogspot.com)  
 by Tom Geudens  
 - [Reuse] (http://practical-netkernel.blogspot.co.at/2013/02/reuse.html)  
 "Most of our products are re-shuffles of modules we already have."
