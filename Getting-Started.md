@@ -23,6 +23,7 @@ by Tony Butterfield
 by Tom Geudens  
 - [Reuse] (http://practical-netkernel.blogspot.co.at/2013/02/reuse.html)  
 "Most of our products are re-shuffles of modules we already have."
+- [Give me the tools] (http://practical-netkernel.blogspot.co.at/2012/01/give-me-tools.html)
 - [Back to the beginning ... unit testing] (http://practical-netkernel.blogspot.co.at/2013/12/back-to-beginning-unit-test.html)
 - [Back to the beginning ... logging] (http://practical-netkernel.blogspot.co.at/2014/01/back-to-beginning-logging.html)
 - [Back to the beginning ... mapper pattern] (http://practical-netkernel.blogspot.co.at/2013/11/back-to-beginning-mapper-pattern.html)
