@@ -2,6 +2,10 @@
 
 - [Tutorials and video guide] (http://docs.netkernel.org/book/view/book:tutorial:guide/doc:tutorial:title)
 
+- [Durable Scope] (http://durablescope.blogspot.com) Blog by Tony Butterfield
+
+- [Practical NetKernel](http://practical-netkernel.blogspot.com) Blog by Tom Geudens
+
 - [Turning APIs into Resources](http://theprosegarden.com/contents-of-recent-issues/#01-15)  
 Tom Geudens, PragPub Magazine, Jan 2015
 
