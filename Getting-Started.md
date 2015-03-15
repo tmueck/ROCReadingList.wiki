@@ -23,7 +23,8 @@ by Tom Geudens
 - [Back to the beginning ... unit testing] (http://practical-netkernel.blogspot.co.at/2013/12/back-to-beginning-unit-test.html) 
 - [Back to the beginning ... mapper pattern] (http://practical-netkernel.blogspot.co.at/2013/11/back-to-beginning-mapper-pattern.html)
 - [Different fulcrum ports] (http://practical-netkernel.blogspot.co.at/2012/06/different-fulcrum-ports.html) 
-- [Outside the comfort zone](http://practical-netkernel.blogspot.co.at/2012/06/outside-comfort-zone.html)
+- [Outside the comfort zone](http://practical-netkernel.blogspot.co.at/2012/06/outside-comfort-zone.html)    
+One of the first things that I liked in NetKernel was that I could easily create applications and make them accessible on the intranet/internet without knowing a whole lot about webserver deployment, jar and war, web.xml, ... I still don't. I come from a system administrator background. 
 - [Cache makes NetKernel go round] (http://practical-netkernel.blogspot.co.at/2012/06/cache-makes-netkernel-go-round.html)
 - [The nature of ducks] (http://practical-netkernel.blogspot.co.at/2012/05/nature-of-ducks.html)
 - [Logging] (http://practical-netkernel.blogspot.co.at/2012/04/logging.html)
