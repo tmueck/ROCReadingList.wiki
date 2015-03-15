@@ -9,7 +9,7 @@
 
 - [**Tutorials and video guide**] (http://docs.netkernel.org/book/view/book:tutorial:guide/doc:tutorial:title)
 
-- [Gradle Plug-in for NetKernel on GitHub] (https://github.com/1060NetKernel/gradle-plugin)
+- [**Gradle Plug-in for NetKernel on GitHub**] (https://github.com/1060NetKernel/gradle-plugin)
 
 ###Quotes for ROCers
 
