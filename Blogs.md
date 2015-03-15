@@ -1,6 +1,10 @@
 ##[**Durable Scope**] (http://durablescope.blogspot.com)  
 by Tony Butterfield  
 - [Mindmap of Netkernel] (http://durablescope.blogspot.co.at/2012/08/mindmap-of-netkernel-universe.html)
+- [REST and ROC](http://durablescope.blogspot.co.at/2012/07/rest-and-roc.html)
+- [Resource-Oriented Modeling Language] (http://durablescope.blogspot.co.at/2010/10/resource-oriented-modelling-language.html)
+- [Where is the API? Where is the Code?](http://durablescope.blogspot.co.at/2009/11/wheres-api-wheres-code.html)
+
 
 ##[**Practical NetKernel**](http://practical-netkernel.blogspot.com)  
 by Tom Geudens  
