@@ -10,7 +10,6 @@ thousands of slaves.
 
 _Dr. Alan Kay, Father of OO Programming_  
 
-***
 
 > In order to handle large systems over time, there needs to be a high level description of information...a language which allows the uniform representation of information. Algo- rithms is one type of information that has to do with computations, but there are other
 types.  
@@ -19,7 +18,6 @@ on their own, allowing the user to mix them at will, just like with any other ty
 
 _Terry Winograd_
 
-***
 
 > This software transformation, whatever it is, is coming. It must come; because we simply cannot keep piling complexity upon complexity. We need some new organizing principle that revamps the very foundations of the way we think about software and opens up vistas that will take us into the 22nd century.  
 
