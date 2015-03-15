@@ -1,4 +1,4 @@
-### Published Articles
+### Articles
 
 - [**Turning APIs into Resources**](http://theprosegarden.com/contents-of-recent-issues/#01-15)  
 Tom Geudens, PragPub Magazine, Jan 2015
