@@ -2,6 +2,9 @@
 William Kent
 
 - [Savitch's Theorem] (http://rjlipton.wordpress.com/2009/04/05/savitchs-theorem/)
+Theorem: For any {s(n) \ge \log n},
+
+\displaystyle  \mathsf{NSPACE}(s(n)) \subseteq \mathsf{DSPACE}(s(n)^{2}). 
 
 - [Programming and scaling] (http://www.tele-task.de/archive/video/flash/14029/?goback=%2Egmr_78256%2Egde_78256_member_262128457)  
 Dr. Alan Kay lecture at the Hasso-Plattner-Institute in Potsdam﻿
