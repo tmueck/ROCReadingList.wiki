@@ -17,7 +17,8 @@ Dr. Alan Kay lecture at the Hasso-Plattner-Institute in Potsdam﻿
 
 - [The UNIX Operating System](https://youtu.be/tc4ROCJYbm0) (AT&T Archives)
 
-- [Competitive Engineering: A Handbook For Systems Engineering, Requirements Engineering, and Software Engineering Using Planguage](http://www.amazon.com/Competitive-Engineering-Handbook-Requirements-Planguage/dp/0750665076)
+- [Competitive Engineering: A Handbook For Systems Engineering, Requirements Engineering, and Software Engineering Using Planguage](http://www.amazon.com/Competitive-Engineering-Handbook-Requirements-Planguage/dp/0750665076)  
+Tom Gilb
 
 - [Mechanics of Solids, Planar Rigid Body] (https://youtu.be/whB7IX3NQpg)  
 Prof. M.S. Siva Kumar, Department of Applied Mechanics, India Institute of Technology, Madras    
