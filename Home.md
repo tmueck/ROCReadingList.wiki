@@ -1,6 +1,6 @@
 ###What is a **ROCer**?
 
-Definition: "a developer with a background in science, music, engineering, history, philosophy, mathematics, physics ... who learned to think and analyze in the real world, outside the software box."
+Definition: "a developer with a background in science, music, engineering, history, philosophy, mathematics, physics ... who learned to think and analyze the real world not just software."
 
 ###Basics
 
