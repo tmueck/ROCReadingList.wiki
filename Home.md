@@ -1,9 +1,7 @@
 What is a **ROCer**?
 - a person in the know
 - somebody who just gets it
-- an independent thinker
-- someone not susceptible to peer pressure
-- a developer with a science, engineering, music, history or other background, not just plain-old coding.
+- a thinking coder with a background in science, engineering, music, history...
 - someone a cut above the rest
 
 ###Basics
