@@ -1,9 +1,3 @@
-###Basics
-
-- [**Resource Oriented Computing in a nutshell**](http://docs.netkernel.org/book/view/book:roc:guide/doc:roc:nutshell)
-
-- [**Tutorials and video guide**] (http://docs.netkernel.org/book/view/book:tutorial:guide/doc:tutorial:title)
-
 ### White Papers
 
 - [**Enterprise Software Systems at Web-scale**](http://resources.1060research.com/docs/2014/NetKernel-ROC-Value-Proposition-v1.2.pdf)  
