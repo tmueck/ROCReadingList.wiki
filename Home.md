@@ -9,7 +9,7 @@ What is a **ROCer**?
 
 - [**Tutorials and video guide**] (http://docs.netkernel.org/book/view/book:tutorial:guide/doc:tutorial:title)
 
-##Quotes for ROCers
+###Quotes for ROCers
 
 > Most software today is very much like an Egyptian pyramid with millions of bricks piled on top of each other, with no structural integrity, but just done by brute force and
 thousands of slaves.  
