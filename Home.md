@@ -1,11 +1,11 @@
-> What makes us innovative? In many cases, it is an almost overwhelming level of dissatisfaction with current state of the world.
-Tim Kastelle
+> What makes us innovative? In many cases, it is an almost overwhelming level of dissatisfaction with current state of the world.  -- _Tim Kastelle_
 
   
 What is a ROCer?   
-- fearless coder/developer who wants to discover completely new ways of doing things
-what motives a ROCer?  
-an almost overwhelming level of dissatisfaction with current state of software development
+- a fearless coder/developer who wants to discover completely new ways of doing things  
+
+What motives a ROCer?  
+- an almost overwhelming level of dissatisfaction with the current state of software development
 
 ###Basics
 
