@@ -2,7 +2,7 @@
 
 **Definition** 
 
-"a coder/developer with a background in science, music, engineering, history, philosophy, mathematics, architecture or physics ... who learned to think and analyze the real world not just software. ... in other words a **Renaissance Geek**. 
+"a fearless coder/developer who wants to discover completely new ways of doing things." 
 
 ###Basics
 
