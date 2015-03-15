@@ -1,3 +1,6 @@
+- [Mechanics of solids, Planar Rigid Body] (https://youtu.be/whB7IX3NQpg)  
+Prof. M.S. Siva Kumar, Department of Applied Mechanics, India Institute of Technology, Madras
+
 - [Flatland, A Romance of Many Dimensions] (http://www.eldritchpress.org/eaa/FL.HTM)  
 Edwin Abbott Abbott, Second Edition, 1884
 
