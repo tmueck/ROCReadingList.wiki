@@ -8,7 +8,7 @@ Definition: "a coder/developer with a background in science, music, engineering,
 
 - [**Tutorials and video guide**] (http://docs.netkernel.org/book/view/book:tutorial:guide/doc:tutorial:title)
 
-- [Download NetKernel]  
+- [**Download NetKernel**]  
 (http://www.1060research.com/resources/)
 
 - [**Gradle Plug-in for NetKernel on GitHub**] (https://github.com/1060NetKernel/gradle-plugin)
