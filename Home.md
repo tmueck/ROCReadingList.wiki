@@ -1,5 +1,5 @@
 **What is a ROCer?**  
-- a fearless coder/developer who wants to discover completely new ways of doing things  
+- a fearless coder who wants to discover completely new ways of doing things  
 
 **What often motives a ROCer?**  
 - an almost overwhelming level of dissatisfaction with the current state of software development, its myriad languages and frameworks
