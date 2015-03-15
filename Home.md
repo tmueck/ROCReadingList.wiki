@@ -2,7 +2,7 @@
 
 - [Tutorials and video guide] (http://docs.netkernel.org/book/view/book:tutorial:guide/doc:tutorial:title)
 
-- [Enterprise Software Systems at Web-scale](http://resources.1060research.com/docs/2014/NetKernel-ROC-Value-Proposition-v1.2.pdf) Extending the Useful Life of Software for Lasting Value]  
+- [Enterprise Software Systems at Web-scale](http://resources.1060research.com/docs/2014/NetKernel-ROC-Value-Proposition-v1.2.pdf) Extending the Useful Life of Software for Lasting Value  
 1060 Research - White Paper
 
 - [Durable Scope] (http://durablescope.blogspot.com) Blog by Tony Butterfield
