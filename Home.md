@@ -32,5 +32,5 @@ _Terry Winograd_
 
 _Robert Cecil Martin, aka “Uncle Bob”_
 
->**Degrees of freedom** In mechanics, the degree of freedom (DOF) of a mechanical system is the number of independent parameters that define its configuration.
-![](http://upload.wikimedia.org/wikipedia/commons/8/88/Brosen_shipsmovemensonthewave.svg)
+> Six degrees of freedom (6DoF) refers to the freedom of movement of a rigid body in three-dimensional space. Specifically, the body is free to move forward/backward, up/down, left/right (translation in three perpendicular axes) combined with rotation about three perpendicular axes, often termed pitch, yaw, and roll.
+![](http://upload.wikimedia.org/wikipedia/commons/f/fa/6DOF_en.jpg)
