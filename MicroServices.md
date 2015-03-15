@@ -20,3 +20,7 @@ Jeremy Deane, SOAInstitute.org
 - [REST for Java developers Part 3: NetKernel](http://www.javaworld.com/article/2077983/soa/scripting-jvm-languages-rest-for-java-developers-part-3-netkernel.html)
 A next-generation environment where SOA meets multi-core  
 Brian Sletten, JavaWorld.com
+
+- [**Enterprise Software Systems at Web-scale**](http://resources.1060research.com/docs/2014/NetKernel-ROC-Value-Proposition-v1.2.pdf)  
+Extending the Useful Life of Software for Lasting Value  
+by 1060 Research 
