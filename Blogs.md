@@ -3,7 +3,11 @@ by Tony Butterfield
 - [Mindmap of Netkernel] (http://durablescope.blogspot.co.at/2012/08/mindmap-of-netkernel-universe.html)
 - [REST and ROC](http://durablescope.blogspot.co.at/2012/07/rest-and-roc.html)
 - [Resource-Oriented Modeling Language] (http://durablescope.blogspot.co.at/2010/10/resource-oriented-modelling-language.html)
-- [Where is the API? Where is the Code?](http://durablescope.blogspot.co.at/2009/11/wheres-api-wheres-code.html)
+- [Where's the API? Where's the Code?](http://durablescope.blogspot.co.at/2009/11/wheres-api-wheres-code.html)
+- [ROC: The Web inside](http://durablescope.blogspot.co.at/2009/10/roc-web-inside.html)
+- [Modularity of Addressing](http://durablescope.blogspot.co.at/2009/10/modularity-of-addressing.html)
+- [Rich Representations](http://durablescope.blogspot.co.at/2009/10/rich-representations.html)
+- [ROC: Dynamic Resolution](http://durablescope.blogspot.co.at/2009/10/roc-dynamic-resolution.html)
 
 
 ##[**Practical NetKernel**](http://practical-netkernel.blogspot.com)  
