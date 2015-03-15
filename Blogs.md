@@ -14,8 +14,8 @@ by Tony Butterfield
 
 ##[**Practical NetKernel**](http://practical-netkernel.blogspot.com)  
 by Tom Geudens  
-One of the first things that I liked in NetKernel was that I could easily create applications and make them accessible on the intranet/internet without knowing a whole lot about webserver deployment, jar and war, web.xml, ... I still don't. I come from a system administrator background.  
-I am an old school Oracle/HPUX/Linux Administrator. I write shell scripts to automate my tasks, I know the cron-syntax to schedule them. VI(M) syntax has become second nature. ...  
+> ...I could easily create applications and make them accessible on the intranet/internet without knowing a whole lot about webserver deployment, jar and war, web.xml, ... I still don't. I come from a system administrator background.  
+> ...I am an old school Oracle/HPUX/Linux Administrator. I write shell scripts to automate my tasks, I know the cron-syntax to schedule them. VI(M) syntax has become second nature. ...  
 
 - [Reuse] (http://practical-netkernel.blogspot.co.at/2013/02/reuse.html)  
 "Most of our products are re-shuffles of modules we already have."
