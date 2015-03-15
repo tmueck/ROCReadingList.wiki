@@ -3,6 +3,8 @@ William Kent
 
 - [Savitch's Theorem] (http://rjlipton.wordpress.com/2009/04/05/savitchs-theorem/)
 
+- [The Pillars of Computation Theory] (http://www.springer.com/computer/theoretical+computer+science/book/978-0-387-09638-4) State, Encoding, Nondeterminism
+
 - [Programming and scaling] (http://www.tele-task.de/archive/video/flash/14029/?goback=%2Egmr_78256%2Egde_78256_member_262128457)  
 Dr. Alan Kay lecture at the Hasso-Plattner-Institute in Potsdam﻿
 
