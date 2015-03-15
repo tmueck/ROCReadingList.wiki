@@ -1,8 +1,10 @@
 ### About
 - [Tom Geudens on GitHub] (https://github.com/elephantbirdconsulting/netkernel-contribution)
 
-[**Practical NetKernel**](http://practical-netkernel.blogspot.com)  
-by Tom Geudens  
+[**Practical NetKernel Blog**](http://practical-netkernel.blogspot.com)  
+  
+Motivation to NetKernel
+
 > ...I could easily create applications and make them accessible on the intranet/internet without knowing a whole lot about webserver deployment, jar and war, web.xml, ... I still don't. I come from a system administrator background.  
 
 > ...I am an old school Oracle/HPUX/Linux Administrator. I write shell scripts to automate my tasks, I know the cron-syntax to schedule them. VI(M) syntax has become second nature. ...  
@@ -10,6 +12,8 @@ by Tom Geudens
 ### Back to the beginning series
 
 - [Back to the beginning ... hello world] (http://practical-netkernel.blogspot.co.uk/2013/10/back-to-beginning-hello-world.html)
+- [Back to the beginning ... spaces] (http://practical-netkernel.blogspot.co.uk/2013/11/back-to-beginning-spaces.html)
+- [Back to the beginning ... transports] (http://practical-netkernel.blogspot.co.uk/2013/11/back-to-beginning-transports.html)
 - [Back to the beginning ... unit testing] (http://practical-netkernel.blogspot.co.at/2013/12/back-to-beginning-unit-test.html)
 - [Back to the beginning ... logging] (http://practical-netkernel.blogspot.co.at/2014/01/back-to-beginning-logging.html)
 - [Back to the beginning ... mapper pattern] (http://practical-netkernel.blogspot.co.at/2013/11/back-to-beginning-mapper-pattern.html)
@@ -18,7 +22,7 @@ by Tom Geudens
 - [Back to the beginning ... construct](http://practical-netkernel.blogspot.co.at/2014/03/back-to-beginning-construct.html)
 - [Back to the beginning ... XML recursion language](http://practical-netkernel.blogspot.co.at/2014/05/back-to-beginning-xml-recursion-language.html)
 
-***
+### Other Posts
 
 - [Reuse] (http://practical-netkernel.blogspot.co.at/2013/02/reuse.html) - "Most of our products are re-shuffles of modules we already have."
 - [Give me the tools] (http://practical-netkernel.blogspot.co.at/2012/01/give-me-tools.html)
