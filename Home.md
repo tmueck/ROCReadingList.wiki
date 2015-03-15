@@ -1,4 +1,12 @@
-So developers can more easily find information about Resource-Oriented Computing and NetKernel. 
+What is a **ROCer**?
+- a person in the know
+- somebody who just gets it
+- an independent thinker
+- someone not susceptible to peer pressure
+- a developer with a science, engineering, music, history or other background, not just plain-old coding.
+- someone a cut above the rest
+
+Find out more about Resource-Oriented Computing and NetKernel. 
 
 ###Basics
 
