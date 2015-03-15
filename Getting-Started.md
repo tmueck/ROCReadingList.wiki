@@ -15,8 +15,7 @@ with selected posts
 
 [**Durable Scope**] (http://durablescope.blogspot.com)  
 by Tony Butterfield  
-- [Mindmap of Netkernel] (http://durablescope.blogspot.co.at/2012/08/mindmap-of-netkernel-universe.html)
-- 
+- Mindmap of Netkernel] (http://durablescope.blogspot.co.at/2012/08/mindmap-of-netkernel-universe.html)
 
 
 [**Practical NetKernel**](http://practical-netkernel.blogspot.com)  
@@ -26,6 +25,8 @@ by Tom Geudens
 - [different fulcrum ports] (http://practical-netkernel.blogspot.co.at/2012/06/different-fulcrum-ports.html) 
 - [outside the comfort zone](http://practical-netkernel.blogspot.co.at/2012/06/outside-comfort-zone.html)
 - [cache makes NetKernel go round] (http://practical-netkernel.blogspot.co.at/2012/06/cache-makes-netkernel-go-round.html)
+- [the nature of ducks] (http://practical-netkernel.blogspot.co.at/2012/05/nature-of-ducks.html)
+- [logging] (http://practical-netkernel.blogspot.co.at/2012/04/logging.html)
 
 ### Published Articles
 
