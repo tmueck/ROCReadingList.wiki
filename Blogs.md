@@ -14,6 +14,9 @@ by Tony Butterfield
 
 ##[**Practical NetKernel**](http://practical-netkernel.blogspot.com)  
 by Tom Geudens  
+One of the first things that I liked in NetKernel was that I could easily create applications and make them accessible on the intranet/internet without knowing a whole lot about webserver deployment, jar and war, web.xml, ... I still don't. I come from a system administrator background.  
+I am an old school Oracle/HPUX/Linux Administrator. I write shell scripts to automate my tasks, I know the cron-syntax to schedule them. VI(M) syntax has become second nature. ...  
+
 - [Reuse] (http://practical-netkernel.blogspot.co.at/2013/02/reuse.html)  
 "Most of our products are re-shuffles of modules we already have."
 - [Give me the tools] (http://practical-netkernel.blogspot.co.at/2012/01/give-me-tools.html)
@@ -26,7 +29,6 @@ by Tom Geudens
 - [Back to the beginning ... XML recursion language](http://practical-netkernel.blogspot.co.at/2014/05/back-to-beginning-xml-recursion-language.html)
 - [Different fulcrum ports] (http://practical-netkernel.blogspot.co.at/2012/06/different-fulcrum-ports.html) 
 - [Outside the comfort zone](http://practical-netkernel.blogspot.co.at/2012/06/outside-comfort-zone.html)    
-One of the first things that I liked in NetKernel was that I could easily create applications and make them accessible on the intranet/internet without knowing a whole lot about webserver deployment, jar and war, web.xml, ... I still don't. I come from a system administrator background. 
 - [Cache makes NetKernel go round] (http://practical-netkernel.blogspot.co.at/2012/06/cache-makes-netkernel-go-round.html)
 - [The nature of ducks] (http://practical-netkernel.blogspot.co.at/2012/05/nature-of-ducks.html)
 - [Logging] (http://practical-netkernel.blogspot.co.at/2012/04/logging.html)
@@ -34,4 +36,3 @@ One of the first things that I liked in NetKernel was that I could easily create
 - [Time of the tree] (http://practical-netkernel.blogspot.co.at/2012/02/time-of-tree.html)
 - [Wayback machine] (http://practical-netkernel.blogspot.co.at/2012/02/time-machine.html)
 - [It is not a toy] (http://practical-netkernel.blogspot.co.at/2011/12/it-is-not-toy.html)    
-I am an old school Oracle/HPUX/Linux Administrator. I write shell scripts to automate my tasks, I know the cron-syntax to schedule them. VI(M) syntax has become second nature. ...
