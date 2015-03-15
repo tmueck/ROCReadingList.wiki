@@ -10,3 +10,6 @@ Mike Norman, The Virtualization Practice
 
 - [Why Microservices and not Yoctoservices?](http://durablescope.blogspot.co.at/2014/05/why-microservices-and-not-yoctoservices.html)  
 Tony Butterfield, Durable Scope
+
+- [Service-Oriented Development on NetKernel.] (http://www.cloudcomputingexpo.com/node/80883) Patterns, Processes & Products to Reduce System Complexity  
+Dr. Peter Rodgers, CloudComputing Expo, 2005 (slide 4: "Micro-web-services")
