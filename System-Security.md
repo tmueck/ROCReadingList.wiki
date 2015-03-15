@@ -1,3 +1,9 @@
+1) All endpoints contain a logical and a physical part
+2) Code and information are always kept separate
+3) Through architectural patterns one can minimize the risk surface of any one application or system. 
+
+***
+
 - [NKP 3 Party Delegated Trust Demo]
 (http://wiki.netkernel.org/wink/wiki/NetKernel/News/5/10/June_13th_2014#NKP_3-Party_Delegated_Trust_Demo)
 
