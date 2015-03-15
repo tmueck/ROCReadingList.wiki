@@ -1,9 +1,7 @@
 ### About
 - [Tom Geudens on GitHub] (https://github.com/elephantbirdconsulting/netkernel-contribution)
-
-- [Tom Geudens' Blog](http://practical-netkernel.blogspot.com)  
-  
-Motivation to use NetKernel
+- [Tom Geudens' Blog](http://practical-netkernel.blogspot.com)
+- Motivation to use NetKernel
 
 > ...I could easily create applications and make them accessible on the intranet/internet without knowing a whole lot about webserver deployment, jar and war, web.xml, ... I still don't. I come from a system administrator background.  
 
