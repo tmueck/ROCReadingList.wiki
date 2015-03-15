@@ -12,11 +12,14 @@ by 1060 Research
 
 ### Blogs
 
-- [**Durable Scope**] (http://durablescope.blogspot.com)  
+[**Durable Scope**] (http://durablescope.blogspot.com)  
 by Tony Butterfield
 
-- [**Practical NetKernel**](http://practical-netkernel.blogspot.com)  
-by Tom Geudens
+
+[**Practical NetKernel**](http://practical-netkernel.blogspot.com)  
+by Tom Geudens  
+- [back to the beginning ... unit testing] (http://practical-netkernel.blogspot.co.at/2013/12/back-to-beginning-unit-test.html) 
+- [back to the beginning ... mapper pattern] (http://practical-netkernel.blogspot.co.at/2013/11/back-to-beginning-mapper-pattern.html)
 
 ### Published Articles
 
