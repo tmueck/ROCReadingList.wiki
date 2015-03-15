@@ -7,7 +7,7 @@ Tom Geudens, PragPub Magazine, Jan 2015
 The big idea in Object-Oriented Programming was always messaging, not objects or classes. Resource-Oriented Programming gets that right.  
 Ron Hitchens, PragPub Magazine, Dec 2014
 
-- [**Introducing Resource Oriented Computing**] (http://theprosegarden.com/contents-of-recent-issues/#12-14) There’s a program that's been running for 25 years, that scales like nobody’s business, and that’s based on open protocols. Can your code measure up to that?  
+- [**Introducing Resource Oriented Computing**] (http://theprosegarden.com/contents-of-recent-issues/#12-14)  There’s a program that's been running for 25 years, that scales like nobody’s business, and that’s based on open protocols. Can your code measure up to that?  
 Tom Geudens, PragPub Magazine, Dec 2014
 
 ### Books
