@@ -9,6 +9,8 @@
 
 - [**Tutorials and video guide**] (http://docs.netkernel.org/book/view/book:tutorial:guide/doc:tutorial:title)
 
+- [Gradle Plug-in for NetKernel on GitHub] (https://github.com/1060NetKernel/gradle-plugin)
+
 ###Quotes for ROCers
 
 > Most software today is very much like an Egyptian pyramid with millions of bricks piled on top of each other, with no structural integrity, but just done by brute force and
