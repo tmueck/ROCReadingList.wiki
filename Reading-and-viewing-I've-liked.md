@@ -2,8 +2,7 @@
 ![](http://upload.wikimedia.org/wikipedia/commons/8/88/Brosen_shipsmovemensonthewave.svg)
 
 - [Mechanics of Solids, Planar Rigid Body] (https://youtu.be/whB7IX3NQpg)  
-Prof. M.S. Siva Kumar, Department of Applied Mechanics, India Institute of Technology, Madras  
-
+Prof. M.S. Siva Kumar, Department of Applied Mechanics, India Institute of Technology, Madras    
 _This video introduces "degrees of freedom", a concept ubiquitous in science & engineering, very common in Resource-Oriented Computing, however not prevalent in traditional software development (perhaps because computer science is a very young field)_
 
 - [Flatland, A Romance of Many Dimensions] (http://www.eldritchpress.org/eaa/FL.HTM)  
