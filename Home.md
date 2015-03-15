@@ -1,6 +1,8 @@
 ###What is a **ROCer**?
 
-Definition: "a coder/developer with a background in science, music, engineering, history, philosophy, mathematics, architecture, physics ... who learned to think and analyze the real world not just software. ... other words a true ROCer is an Renaissance Geek. 
+**Definition** 
+
+"a coder/developer with a background in science, music, engineering, history, philosophy, mathematics, architecture or physics ... who learned to think and analyze the real world not just software. ... other words a true ROCer is a **Renaissance Geek**. 
 
 ###Basics
 
