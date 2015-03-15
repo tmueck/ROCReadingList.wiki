@@ -1,3 +1,6 @@
+- [Flatland, A Romance of Many Dimensions] (http://www.eldritchpress.org/eaa/FL.HTM)  
+Edwin Abbott Abbott, Second Edition, 1884
+
 - [Data and Reality: A Timeless Perspective on Perceiving and Managing Information in Our Imprecise World] (http://www.amazon.com/Data-Reality-Perspective-Perceiving-Information/dp/1935504215)  
 William Kent
 
