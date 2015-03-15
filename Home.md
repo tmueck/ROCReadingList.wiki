@@ -1,1 +1,1 @@
-Welcome to the ROCReadingList wiki!
+So developers can more easily find information about Resource-Oriented Computing and NetKernel. 
