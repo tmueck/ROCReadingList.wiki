@@ -18,7 +18,7 @@
 
 ###Quotes for ROCers
 
-**Dr. Alan Kay, Father of OO Programming, SmallTalk** (http://en.wikipedia.org/wiki/Alan_Kay)
+[**Dr. Alan Kay, Father of OO Programming, SmallTalk**] (http://en.wikipedia.org/wiki/Alan_Kay)
 > Most software today is very much like an Egyptian pyramid with millions of bricks piled on top of each other, with no structural integrity, but just done by brute force and
 thousands of slaves.  
 
