@@ -4,8 +4,9 @@
 What is a ROCer?   
 - a fearless coder/developer who wants to discover completely new ways of doing things  
 
-What motives a ROCer?  
-- an almost overwhelming level of dissatisfaction with the current state of software development, its myriad languages and frameworks, a belief that there is something better
+What often motives a ROCer?  
+- an almost overwhelming level of dissatisfaction with the current state of software development, its myriad languages and frameworks
+- a belief that there is something better
 
 ###Basics
 
@@ -44,3 +45,7 @@ _Robert Cecil Martin, aka “Uncle Bob”_
 ![](http://upload.wikimedia.org/wikipedia/commons/f/fa/6DOF_en.jpg)
 
 _Wikipedia_
+
+> every major result in elementary Computation Theory—the portion of the Theory that every com- puter scientist should have in his/her conceptual kitbag—refers in some funda- mental way to one or more of three conceptual “pillars”—State, Encoding, and Nondeterminism
+
+_Arnold Rosenberg, "[The "Big-Ideas" Computation Theory Course for the Undergraduate]" (http://people.cs.umass.edu/~rsnbrg/teach-eatcs.pdf)_ 
