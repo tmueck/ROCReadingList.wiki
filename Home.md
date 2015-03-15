@@ -47,6 +47,7 @@ refers to the freedom of movement of a rigid body in three-dimensional space. Sp
 
 _Wikipedia_
 
-> every major result in elementary Computation Theory—the portion of the Theory that every com- puter scientist should have in his/her conceptual kitbag—refers in some funda- mental way to one or more of three conceptual “pillars”—State, Encoding, and Nondeterminism
+> The Three Pillars of Computation Theory  
+every major result in elementary Computation Theory—the portion of the Theory that every com- puter scientist should have in his/her conceptual kitbag—refers in some funda- mental way to one or more of three conceptual “pillars” — **State, Encoding, and Nondeterminism**
 
-_Arnold Rosenberg, "[The "Big-Ideas" Computation Theory Course for the Undergraduate]" (http://people.cs.umass.edu/~rsnbrg/teach-eatcs.pdf)_ 
+_Arnold Rosenberg_, [The "Big-Ideas" Computation Theory Course for the Undergraduate] (http://people.cs.umass.edu/~rsnbrg/teach-eatcs.pdf)
