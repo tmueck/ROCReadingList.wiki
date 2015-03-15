@@ -1,3 +1,6 @@
+- [Data and Reality: A Timeless Perspective on Perceiving and Managing Information in Our Imprecise World] (http://www.amazon.com/Data-Reality-Perspective-Perceiving-Information/dp/1935504215)  
+William Kent
+
 - [Savitch's Theorem] (http://rjlipton.wordpress.com/2009/04/05/savitchs-theorem/)
 
 - [Programming and scaling] (http://www.tele-task.de/archive/video/flash/14029/?goback=%2Egmr_78256%2Egde_78256_member_262128457)  
