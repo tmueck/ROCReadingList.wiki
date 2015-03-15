@@ -1,5 +1,5 @@
-1) All endpoints contain a logical and a physical part
-2) Code and information are always kept separate
+1) All endpoints contain a logical and a physical part  
+2) Code and information are always kept separate  
 3) Through architectural patterns one can minimize the risk surface of any one application or system. 
 
 ***
