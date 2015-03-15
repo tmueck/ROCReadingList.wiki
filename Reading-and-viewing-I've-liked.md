@@ -9,6 +9,9 @@ William Kent
 - [The Pillars of Computation Theory] (http://www.springer.com/computer/theoretical+computer+science/book/978-0-387-09638-4) State, Encoding, Nondeterminism  
 Arnold Rosenberg, Springer, 2010
 
+- [The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses] (http://www.amazon.com/Lean-Startup-Entrepreneurs-Continuous-Innovation/dp/0307887898/ref=sr_1_1?ie=UTF8&qid=1426431952&sr=8-1&keywords=lean+startup)  
+Eric Ries
+
 - [The Hitchhikers Guide to the Galaxy Episode 1](https://youtu.be/tTNuldPhP20)  
 BBC mini series video adaptation from BBC radio adaptation from Douglas Adams' science fiction (book) trilogy: The Hitcher's Guide to the Galaxy, Life the Universe and Everything and The Restaurant at the End of the Universe.
 
