@@ -1,5 +1,3 @@
-Resource-Oriented Computing and Programming Languages
-
 - Introduction NetKernel News, Volume 2, Issue 4  
 - Imports and Extrinsic Functions NetKernel News, Volume 2, Issue 5  
 - Arguments NetKernel News, Volume 2, Issue 7  
