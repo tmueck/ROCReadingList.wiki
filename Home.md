@@ -36,7 +36,7 @@ Morgan & Claypool, 2013
 * [Antifragile. Things that gain from disorder.] (http://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/) Nicholas Taleb
 * [Concepts of Modern Mathematics.] (http://store.doverpublications.com/0486284247.html) Ian Stewart
 * [Hitchhiker's Guide to the Galaxy] (http://www.amazon.com/Hitchhikers-Guide-Galaxy-Douglas-Adams/dp/0345391802/ref=sr_1_1?ie=UTF8&qid=1438248005&sr=8-1&keywords=hitchhikers+guide+to+the+galaxy)
-* [] ()
+* [The Language Instinct. How the mind creates language.] (http://www.amazon.com/Language-Instinct-Mind-Creates-P-S/dp/0061336467/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=&sr=) Steven Pinker
 
 
 ###[PragPub Magazine, January 2015](http://theprosegarden.com/contents-of-recent-issues/#01-15)
