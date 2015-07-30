@@ -51,15 +51,15 @@ Why Microservices and not Yoctoservices?
 Durable Scope
 http://durablescope.blogspot.co.at/2014/05/why-microservices-and-not-yoctoservices.html
 
-Jeremy Deane
-Resource Oriented Architecture
+**Jeremy Deane
+[Resource Oriented Architecture] (http://www.soainstitute.org/resources/articles/resource-oriented-architecture)
 SOAInstitute.org
-http://www.soainstitute.org/resources/articles/resource-oriented-architecture
 
-Brian Sletten
-REST for Java developers Part 3: NetKernel
+
+**Brian Sletten
+[REST for Java developers Part 3: NetKernel] (http://www.javaworld.com/article/2077983/soa/scripting-jvm-languages-rest-for-java-developers-part-3-netkernel.html)
 A next-generation environment where SOA meets multi-core
 JavaWorld.com
-http://www.javaworld.com/article/2077983/soa/scripting-jvm-languages-rest-for-java-developers-part-3-netkernel.html
 
-Randolph Kahle.[Using Resources and Services to Build Flexible Software](https://prezi.com/bd4dvd_lrenk/flexible-architecture/)
+
+**Randolph Kahle. [Using Resources and Services to Build Flexible Software](https://prezi.com/bd4dvd_lrenk/flexible-architecture/)
