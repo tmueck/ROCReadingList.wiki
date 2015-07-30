@@ -175,3 +175,11 @@ http://www.1060research.com/netkernel/scaling/
 Can We Abstract Away from Multiple Cores in Coding?
 Cutting Edge Computing, Trends in Computer Software and Strategy
 https://pvarhol.wordpress.com/2010/03/14/can-we-abstract-away-from-multiple-cores-in-coding/
+
+### Quotes
+
+> “Myriad computational systems, both hardware and software, are organized as state-transition systems. Such a system evolves over time (or, computes) by continually changing state in response to one or more discrete stimuli (typically termed “inputs”). When in a “stable” situation, the system is in a well-defined one of its (finitely or infinitely many) states. At any such moment, in response to any valid stimulus, the system goes through some process, ending up in another “stable” situation, in some well-defined state."
+Arnold Rosenberg, U Massachusetts, Amherst
+
+> "Modern-day software systems, even those that presumably function correctly, have a useful and effective shelf life orders of magnitude less than other engineering artifacts."
+DARPA, BRASS BAA, April 2015
