@@ -10,9 +10,9 @@
 * [Download NetKernel from 1060 Research]
 (http://www.1060research.com/resources/)
 
-* [Download NetKernel from GitHub]
+* [Download NetKernel from GitHub](https://github.com/1060NetKernel/getting-started)
 
-### [PragPub Magazine, January 2015] (http://theprosegarden.com/contents-of-recent-issues/#01-15)(https://github.com/1060NetKernel/getting-started)
+### [PragPub Magazine, January 2015] (http://theprosegarden.com/contents-of-recent-issues/#01-15)
 
 * Tom Geudens. [**Turning APIs into Resources.**]
 
