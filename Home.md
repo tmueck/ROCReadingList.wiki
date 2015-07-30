@@ -1,4 +1,4 @@
-## Quick links
+### Developer Quick links
 
 * [Resource Oriented Computing in a Nutshell](http://docs.netkernel.org/book/view/book:roc:guide/doc:roc:nutshell)
 
@@ -16,6 +16,26 @@
 * [Latest Issue] (http://wiki.netkernel.org/wink/wiki/NetKernel/News/latest)
 
 * [Index] (http://wiki.netkernel.org/wink/wiki/NetKernel/News/5/index)
+
+### Books
+
+* Tom Geudens
+[Resource-Oriented Computing with NetKernel: Taking REST Ideas to the Next Level (http://www.amazon.com/Resource-Oriented-Computing-NetKernel-Taking-Ideas-ebook/dp/B0084HJED0/ref=mt_kindle?_encoding=UTF8&me=)
+O'Reilly, 2012
+
+45min - O’Reilly Webcast: [ROCing the World] (https://youtu.be/mVcBICDerHg)
+
+* Brian Sletten
+[Chapter 5. Resource-Oriented Architectures: Being “In the Web”] (http://shop.oreilly.com/product/9780596517984.do)
+in: Beautiful Architecture, Leading Thinkers Reveal the Hidden Beauty in Software Design
+Diomidis Spinellis , Georgios Gousios, editors. O’Reilly, 2009
+
+
+* Brian Sletten. 
+[Resource-Oriented Architecture Patterns for Webs of Data] (http://www.amazon.com/Resource-Oriented-Architecture-Patterns-Synthesis-Lectures/dp/1608459500)
+(Synthesis Lectures on the Semantic Web: Theory and Technology) 
+Morgan & Claypool, 2013
+
 
 ###[PragPub Magazine, January 2015](http://theprosegarden.com/contents-of-recent-issues/#01-15)
 
