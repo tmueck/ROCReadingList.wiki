@@ -44,7 +44,7 @@ see also [Ron's presentation @ SkillsMatter] (https://skillsmatter.com/skillscas
 The Virtualization Practice
 
 
-* [BestBuy.com Product Catalog via Semantic Endpoints] (http://www.dataversity.net/announcing-best-buy-product-catalog-via-semantic-endpoints/)
+* [BestBuy.com Product Catalog via Semantic Endpoints] (http://www.dataversity.net/announcing-best-buy-product-catalog-via-semantic-endpoints/) DataVersity.net
 
 
 * Dr. Peter Rodgers.
