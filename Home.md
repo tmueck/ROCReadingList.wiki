@@ -15,7 +15,7 @@
 
 * [Index] (http://wiki.netkernel.org/wink/wiki/NetKernel/News/5/index)
 
-### Books
+### Books about ROC & NetKernel
 
 * Tom Geudens
 [Resource-Oriented Computing with NetKernel: Taking REST Ideas to the Next Level] (http://shop.oreilly.com/product/0636920024460.do)
@@ -34,9 +34,11 @@ Diomidis Spinellis , Georgios Gousios, editors. O’Reilly, 2009
 (Synthesis Lectures on the Semantic Web: Theory and Technology) 
 Morgan & Claypool, 2013
 
-### Related books
+### Books you may like
 * [Flatland: A Romance of Many Dimensions] (http://www.amazon.com/Flatland-Romance-Dimensions-Thrift-Editions/dp/048627263X)
 * [The UNIX Hater's Handbook: The Best of UNIX-Haters On-line Mailing Reveals Why UNIX Must Die!] (http://www.amazon.com/The-UNIX-Haters-Handbook-UNIX-Haters/dp/1568842031)
+* [Data and Reality: A Timeless Perspective on Perceiving and Managing Information in Our Imprecise World], 3rd Edition. (http://www.amazon.com/Data-Reality-Perspective-Perceiving-Information/dp/1935504215)
+* [] ()
 
 ###[PragPub Magazine, January 2015](http://theprosegarden.com/contents-of-recent-issues/#01-15)
 
