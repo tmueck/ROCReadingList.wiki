@@ -12,7 +12,7 @@
 
 * [Download NetKernel from GitHub]
 
-### PragPub Magazine, January 2015 (http://theprosegarden.com/contents-of-recent-issues/#01-15)(https://github.com/1060NetKernel/getting-started)
+### [PragPub Magazine, January 2015] (http://theprosegarden.com/contents-of-recent-issues/#01-15)(https://github.com/1060NetKernel/getting-started)
 
 * Tom Geudens. [**Turning APIs into Resources.**]
 
