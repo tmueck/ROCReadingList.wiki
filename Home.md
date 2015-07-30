@@ -1,4 +1,4 @@
-### Developer quick links
+### Developer Quick Links
 * [Resource Oriented Computing in a Nutshell](http://docs.netkernel.org/book/view/book:roc:guide/doc:roc:nutshell)
 * [Tutorials & Video Guide]
 (http://docs.netkernel.org/book/view/book:tutorial:guide/doc:tutorial:title)
@@ -120,20 +120,16 @@ Extending the Useful Life of Software for Lasting Value
 [What is NetKernel and When Would I Want to Use it?] (http://www.quora.com/What-is-NetKernel-and-when-would-I-want-to-use-it)
 Quora.com
 
-* Randolph Kahle and Tom Hicks
-A RESTful Core for Web-like Application Flexibility
-* Part One - [Introduction] (http://www.theserverside.com/news/1363813/A-RESTful-Core-for-Web-like-Application-Flexibility-Part-1)
-* Part Two - Microkernel
-broken link : (
-* Part Three - [Logic Level Programming] (http://www.theserverside.com/news/1363808/A-RESTful-Core-for-Web-like-Application-Flexibility-Part-3-Logical-Level-Programming)
-
-* Part Four - [Patterns] (http://www.theserverside.com/news/1363803/A-RESTful-Core-for-Web-like-Application-Flexibility-Part-4-Patterns)
-
+* Randolph Kahle and Tom Hicks. A RESTful Core for Web-like Application Flexibility
+    * Part One - [Introduction] (http://www.theserverside.com/news/1363813/A-RESTful-Core-for-Web-like-Application-Flexibility-Part-1)
+    * Part Two - Microkernel
+-- broken link
+    * Part Three - [Logic Level Programming] (http://www.theserverside.com/news/1363808/A-RESTful-Core-for-Web-like-Application-Flexibility-Part-3-Logical-Level-Programming)
+    * Part Four - [Patterns] (http://www.theserverside.com/news/1363803/A-RESTful-Core-for-Web-like-Application-Flexibility-Part-4-Patterns)
 
 * Randolph Kahle
 [Decoupling REST URLs from Code using NetKernel Grammars] (http://www.infoq.com/articles/netkernel-grammar)
 InfoQ.com
-
 
 * Peter Rodgers
 [1060 NetKernel - A new Abstraction for Web-systems] (http://www.theserverside.com/news/1364931/1060-NetKernel-A-new-Abstraction-for-Web-systems)
@@ -153,7 +149,6 @@ Comparing Java Concurrent Package, Scala Actors Package and Resource-Oriented co
 * Brian Sletten
 [NetKernel: Moving Beyond Java’s Concurrency] (http://www.devx.com/Java/Article/39973)
 DevX.com
-
 
 * Brian Sletten
 [REST for Java developers Part 3: NetKernel] (http://www.javaworld.com/article/2077983/soa/scripting-jvm-languages-rest-for-java-developers-part-3-netkernel.html)
