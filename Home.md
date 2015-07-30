@@ -1,18 +1,13 @@
-### Developer Quick links
-
+### Developer quick links
 * [Resource Oriented Computing in a Nutshell](http://docs.netkernel.org/book/view/book:roc:guide/doc:roc:nutshell)
-
 * [Tutorials & Video Guide]
 (http://docs.netkernel.org/book/view/book:tutorial:guide/doc:tutorial:title)
-
 * [Download NetKernel from 1060 Research]
 (http://www.1060research.com/resources/)
-
 * [Download NetKernel from GitHub](https://github.com/1060NetKernel/getting-started)
 
 ### NetKernel News
 * [Latest Issue] (http://wiki.netkernel.org/wink/wiki/NetKernel/News/latest)
-
 * [Index] (http://wiki.netkernel.org/wink/wiki/NetKernel/News/5/index)
 
 ### Books about ROC & NetKernel
@@ -167,19 +162,17 @@ DevX.com
 http://www.devx.com/Java/Article/39973
 
 * Brian Sletten
-REST for Java developers Part 3: NetKernel
+[REST for Java developers Part 3: NetKernel] (http://www.javaworld.com/article/2077983/soa/scripting-jvm-languages-rest-for-java-developers-part-3-netkernel.html)
 A next-generation environment where SOA meets multi-core
 JavaWorld.com
-http://www.javaworld.com/article/2077983/soa/scripting-jvm-languages-rest-for-java-developers-part-3-netkernel.html
+
 
 * 1060research.com
-Linear Scaling
-http://www.1060research.com/netkernel/scaling/
+[Linear Scaling] (http://www.1060research.com/netkernel/scaling/)
 
 * Peter Varhol
-Can We Abstract Away from Multiple Cores in Coding?
+[Can We Abstract Away from Multiple Cores in Coding?] (https://pvarhol.wordpress.com/2010/03/14/can-we-abstract-away-from-multiple-cores-in-coding/)
 Cutting Edge Computing, Trends in Computer Software and Strategy
-https://pvarhol.wordpress.com/2010/03/14/can-we-abstract-away-from-multiple-cores-in-coding/
 
 ### Quotes
 
