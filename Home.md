@@ -28,3 +28,42 @@
 
 * Tom Geudens. **Introducing Resource Oriented Computing.** There’s a program that's been running for 25 years, that scales like nobody’s business, and that’s based on open protocols. Can your code measure up to that? 
 
+## Services & Microservices
+
+Mike Norman
+[NetKernel: Microservices with Enhanced Resource Binding](http://www.virtualizationpractice.com/netkernel-microservices-enhanced-resource-binding-26864/)
+The Virtualization Practice
+
+
+BestBuy.com Product Catalog via Semantic Endpoints
+http://www.dataversity.net/announcing-best-buy-product-catalog-via-semantic-endpoints/
+
+Dr. Peter Rodgers
+Service-Oriented Development on NetKernel. Patterns, Processes & Products to Reduce System Complexity
+CloudComputing Expo 
+http://www.cloudcomputingexpo.com/node/80883
+
+Tom Akehurst
+Microservices & Monoliths, Is there a Third Way?
+Zen Slapped, Moments of enlightenment, delivered abruptly
+http://www.tomakehurst.com/microservices-and-monoliths-is-there-a-third-way/
+
+Tony Butterfield
+Why Microservices and not Yoctoservices?
+Durable Scope
+http://durablescope.blogspot.co.at/2014/05/why-microservices-and-not-yoctoservices.html
+
+Jeremy Deane
+Resource Oriented Architecture
+SOAInstitute.org
+http://www.soainstitute.org/resources/articles/resource-oriented-architecture
+
+Brian Sletten
+REST for Java developers Part 3: NetKernel
+A next-generation environment where SOA meets multi-core
+JavaWorld.com
+http://www.javaworld.com/article/2077983/soa/scripting-jvm-languages-rest-for-java-developers-part-3-netkernel.html
+
+Randolph Kahle
+Using Resources and Services to Build Flexible Software
+https://prezi.com/bd4dvd_lrenk/flexible-architecture/
