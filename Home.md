@@ -146,7 +146,6 @@ http://www.theserverside.com/news/1364931/1060-NetKernel-A-new-Abstraction-for-W
 ### Scalability & Concurrency
 
 > Concurrent programming is hard because on the one hand there is not a single concurrency abstraction that fits all problems, and on the other hand the various different abstractions are rarely designed to be used in combination with each other. 
-
 Stefan Marr, Postdoc, Kepler Univ. 2014
 
 Due to the ROC abstraction, NetKernel load-balances software across CPU cores in the same way that a Web application is load-balanced across an array of servers. 
@@ -179,11 +178,7 @@ https://pvarhol.wordpress.com/2010/03/14/can-we-abstract-away-from-multiple-core
 ### Quotes
 
 > “Myriad computational systems, both hardware and software, are organized as state-transition systems. Such a system evolves over time (or, computes) by continually changing state in response to one or more discrete stimuli (typically termed “inputs”). When in a “stable” situation, the system is in a well-defined one of its (finitely or infinitely many) states. At any such moment, in response to any valid stimulus, the system goes through some process, ending up in another “stable” situation, in some well-defined state."
-
-Arnold Rosenberg, U Massachusetts, Amherst
-
-[The Pillars of Computation Theory. State, Encoding, Nondeterminism.] (http://www.springer.com/us/book/9780387096384) Springer, Universitext. 2010
+Arnold Rosenberg, U Massachusetts, Amherst. [The Pillars of Computation Theory. State, Encoding, Nondeterminism.] (http://www.springer.com/us/book/9780387096384) Springer, Universitext. 2010
 
 > "Modern-day software systems, even those that presumably function correctly, have a useful and effective shelf life orders of magnitude less than other engineering artifacts."
-
 DARPA, BRASS BAA, April 2015
