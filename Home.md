@@ -12,9 +12,9 @@
 
 * [Download NetKernel from GitHub](https://github.com/1060NetKernel/getting-started)
 
-### [PragPub Magazine, January 2015] (http://theprosegarden.com/contents-of-recent-issues/#01-15)
+###[PragPub Magazine, January 2015](http://theprosegarden.com/contents-of-recent-issues/#01-15)
 
-* Tom Geudens. [**Turning APIs into Resources.**]
+* Tom Geudens. **Turning APIs into Resources.**
 
 ###[PragPub Magazine, December 2014](http://theprosegarden.com/contents-of-recent-issues/#12-14)
 
@@ -62,6 +62,4 @@ A next-generation environment where SOA meets multi-core
 JavaWorld.com
 http://www.javaworld.com/article/2077983/soa/scripting-jvm-languages-rest-for-java-developers-part-3-netkernel.html
 
-Randolph Kahle
-Using Resources and Services to Build Flexible Software
-https://prezi.com/bd4dvd_lrenk/flexible-architecture/
+Randolph Kahle.[Using Resources and Services to Build Flexible Software](https://prezi.com/bd4dvd_lrenk/flexible-architecture/)
