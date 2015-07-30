@@ -20,7 +20,7 @@
 ### Books
 
 * Tom Geudens
-[Resource-Oriented Computing with NetKernel: Taking REST Ideas to the Next Level (http://www.amazon.com/Resource-Oriented-Computing-NetKernel-Taking-Ideas-ebook/dp/B0084HJED0/ref=mt_kindle?_encoding=UTF8&me=)
+[Resource-Oriented Computing with NetKernel: Taking REST Ideas to the Next Level] (http://shop.oreilly.com/product/0636920024460.do)
 O'Reilly, 2012
 
 45min - O’Reilly Webcast: [ROCing the World] (https://youtu.be/mVcBICDerHg)
