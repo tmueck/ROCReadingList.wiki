@@ -12,6 +12,11 @@
 
 * [Download NetKernel from GitHub](https://github.com/1060NetKernel/getting-started)
 
+### NetKernel News
+* [Latest Issue] (http://wiki.netkernel.org/wink/wiki/NetKernel/News/latest)
+
+* [Index] (http://wiki.netkernel.org/wink/wiki/NetKernel/News/5/index)
+
 ###[PragPub Magazine, January 2015](http://theprosegarden.com/contents-of-recent-issues/#01-15)
 
 * Tom Geudens. **Turning APIs into Resources.** 
