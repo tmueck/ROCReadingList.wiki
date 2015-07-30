@@ -36,6 +36,11 @@ Diomidis Spinellis , Georgios Gousios, editors. O’Reilly, 2009
 (Synthesis Lectures on the Semantic Web: Theory and Technology) 
 Morgan & Claypool, 2013
 
+***
+
+### Reading I've liked
+[Flatland: A Romance of Many Dimensions] (http://www.amazon.com/Flatland-Romance-Dimensions-Thrift-Editions/dp/048627263X)
+
 
 ###[PragPub Magazine, January 2015](http://theprosegarden.com/contents-of-recent-issues/#01-15)
 
