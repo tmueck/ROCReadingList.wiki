@@ -99,3 +99,20 @@ JavaWorld.com
 
 
 * Randolph Kahle. [Using Resources and Services to Build Flexible Software](https://prezi.com/bd4dvd_lrenk/flexible-architecture/)
+
+### Articles & White Papers
+
+Dr. Peter Rodgers, Tony Butterfield, Randolph Kahle, Jeremy Deane
+Collection of Articles on NetKernel and Resource-Oriented Computing
+1060 Research Ltd. / InfoQ  (200+ pages)
+http://resources.1060research.com/docs/Collection-ROC-NetKernel-v1.1.1.pdf
+
+1060 Technical White Paper
+Peter Rodgers
+Resource Oriented Computing and Adaptive Systems 
+http://resources.1060research.com/docs/2015/Resource-Oriented-Computing-Adaptive-Systems-ROCAS-1.2.pdf
+
+1060 Research - White Paper
+Enterprise Software Systems at Web-scale
+Extending the Useful Life of Software for Lasting Value
+http://resources.1060research.com/docs/2014/NetKernel-ROC-Value-Proposition-v1.2.pdf
