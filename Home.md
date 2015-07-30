@@ -102,75 +102,76 @@ JavaWorld.com
 
 ### Articles & White Papers
 
-Dr. Peter Rodgers, Tony Butterfield, Randolph Kahle, Jeremy Deane
+* Dr. Peter Rodgers, Tony Butterfield, Randolph Kahle, Jeremy Deane
 Collection of Articles on NetKernel and Resource-Oriented Computing
 1060 Research Ltd. / InfoQ  (200+ pages)
 http://resources.1060research.com/docs/Collection-ROC-NetKernel-v1.1.1.pdf
 
-1060 Technical White Paper
+* 1060 Technical White Paper
 Peter Rodgers
 Resource Oriented Computing and Adaptive Systems 
 http://resources.1060research.com/docs/2015/Resource-Oriented-Computing-Adaptive-Systems-ROCAS-1.2.pdf
 
-1060 Research - White Paper
+* 1060 Research - White Paper
 Enterprise Software Systems at Web-scale
 Extending the Useful Life of Software for Lasting Value
 http://resources.1060research.com/docs/2014/NetKernel-ROC-Value-Proposition-v1.2.pdf
 
-Brian Sletten
+* Brian Sletten
 What is NetKernel and When Would I Want to Use it?
 Quora.com
 http://www.quora.com/What-is-NetKernel-and-when-would-I-want-to-use-it
 
-Randolph Kahle and Tom Hicks
+* Randolph Kahle and Tom Hicks
 A RESTful Core for Web-like Application Flexibility
-Part One - Introduction
+* Part One - Introduction
 http://www.theserverside.com/news/1363813/A-RESTful-Core-for-Web-like-Application-Flexibility-Part-1
-Part Two - Microkernel
+* Part Two - Microkernel
 broken link : (
-Part Three - Logic Level Programming
+* Part Three - Logic Level Programming
 http://www.theserverside.com/news/1363808/A-RESTful-Core-for-Web-like-Application-Flexibility-Part-3-Logical-Level-Programming
-Part Four - Patterns
+* Part Four - Patterns
 http://www.theserverside.com/news/1363803/A-RESTful-Core-for-Web-like-Application-Flexibility-Part-4-Patterns
 
-Randolph Kahle
+* Randolph Kahle
 Decoupling REST URLs from Code using NetKernel Grammars
 InfoQ.com
 http://www.infoq.com/articles/netkernel-grammar
 
-Peter Rodgers
+* Peter Rodgers
 1060 NetKernel - A new Abstraction for Web-systems
 TheServerSide.com
 http://www.theserverside.com/news/1364931/1060-NetKernel-A-new-Abstraction-for-Web-systems
 
 ### Scalability & Concurrency
 
-Concurrent programming is hard because on the one hand there is not a single concurrency abstraction that fits all problems, and on the other hand the various different abstractions are rarely designed to be used in combination with each other. 
+> Concurrent programming is hard because on the one hand there is not a single concurrency abstraction that fits all problems, and on the other hand the various different abstractions are rarely designed to be used in combination with each other. 
+
 Stefan Marr, Postdoc, Kepler Univ. 2014
 
 Due to the ROC abstraction, NetKernel load-balances software across CPU cores in the same way that a Web application is load-balanced across an array of servers. 
 
-Jeremy Deane
+* Jeremy Deane
 “Resource-Oriented Concurrent Processing
 Comparing Java Concurrent Package, Scala Actors Package and Resource-Oriented concurrency options. 
 http://jeremydeane.net/articles/ResourceOrientedConcurrentProcessing.pdf
 
-Brian Sletten
+* Brian Sletten
 NetKernel: Moving Beyond Java’s Concurrency
 DevX.com
 http://www.devx.com/Java/Article/39973
 
-Brian Sletten
+* Brian Sletten
 REST for Java developers Part 3: NetKernel
 A next-generation environment where SOA meets multi-core
 JavaWorld.com
 http://www.javaworld.com/article/2077983/soa/scripting-jvm-languages-rest-for-java-developers-part-3-netkernel.html
 
-1060research.com
+* 1060research.com
 Linear Scaling
 http://www.1060research.com/netkernel/scaling/
 
-Peter Varhol
+* Peter Varhol
 Can We Abstract Away from Multiple Cores in Coding?
 Cutting Edge Computing, Trends in Computer Software and Strategy
 https://pvarhol.wordpress.com/2010/03/14/can-we-abstract-away-from-multiple-cores-in-coding/
