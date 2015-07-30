@@ -110,40 +110,35 @@ Collection of Articles on NetKernel and Resource-Oriented Computing
 http://resources.1060research.com/docs/Collection-ROC-NetKernel-v1.1.1.pdf
 
 * 1060 Technical White Paper
-Peter Rodgers
-Resource Oriented Computing and Adaptive Systems 
-http://resources.1060research.com/docs/2015/Resource-Oriented-Computing-Adaptive-Systems-ROCAS-1.2.pdf
+[Resource Oriented Computing and Adaptive Systems] (http://resources.1060research.com/docs/2015/Resource-Oriented-Computing-Adaptive-Systems-ROCAS-1.2.pdf) Dr. Peter Rodgers 
 
 * 1060 Research - White Paper
-Enterprise Software Systems at Web-scale
+[Enterprise Software Systems at Web-scale.] (http://resources.1060research.com/docs/2014/NetKernel-ROC-Value-Proposition-v1.2.pdf)
 Extending the Useful Life of Software for Lasting Value
-http://resources.1060research.com/docs/2014/NetKernel-ROC-Value-Proposition-v1.2.pdf
 
 * Brian Sletten
-What is NetKernel and When Would I Want to Use it?
+[What is NetKernel and When Would I Want to Use it?] (http://www.quora.com/What-is-NetKernel-and-when-would-I-want-to-use-it)
 Quora.com
-http://www.quora.com/What-is-NetKernel-and-when-would-I-want-to-use-it
 
 * Randolph Kahle and Tom Hicks
 A RESTful Core for Web-like Application Flexibility
-* Part One - Introduction
-http://www.theserverside.com/news/1363813/A-RESTful-Core-for-Web-like-Application-Flexibility-Part-1
+* Part One - [Introduction] (http://www.theserverside.com/news/1363813/A-RESTful-Core-for-Web-like-Application-Flexibility-Part-1)
 * Part Two - Microkernel
 broken link : (
-* Part Three - Logic Level Programming
-http://www.theserverside.com/news/1363808/A-RESTful-Core-for-Web-like-Application-Flexibility-Part-3-Logical-Level-Programming
-* Part Four - Patterns
-http://www.theserverside.com/news/1363803/A-RESTful-Core-for-Web-like-Application-Flexibility-Part-4-Patterns
+* Part Three - [Logic Level Programming] (http://www.theserverside.com/news/1363808/A-RESTful-Core-for-Web-like-Application-Flexibility-Part-3-Logical-Level-Programming)
+
+* Part Four - [Patterns] (http://www.theserverside.com/news/1363803/A-RESTful-Core-for-Web-like-Application-Flexibility-Part-4-Patterns)
+
 
 * Randolph Kahle
-Decoupling REST URLs from Code using NetKernel Grammars
+[Decoupling REST URLs from Code using NetKernel Grammars] (http://www.infoq.com/articles/netkernel-grammar)
 InfoQ.com
-http://www.infoq.com/articles/netkernel-grammar
+
 
 * Peter Rodgers
-1060 NetKernel - A new Abstraction for Web-systems
+[1060 NetKernel - A new Abstraction for Web-systems] (http://www.theserverside.com/news/1364931/1060-NetKernel-A-new-Abstraction-for-Web-systems)
 TheServerSide.com
-http://www.theserverside.com/news/1364931/1060-NetKernel-A-new-Abstraction-for-Web-systems
+
 
 ### Scalability & Concurrency
 
@@ -152,20 +147,18 @@ http://www.theserverside.com/news/1364931/1060-NetKernel-A-new-Abstraction-for-W
 Due to the ROC abstraction, NetKernel load-balances software across CPU cores in the same way that a Web application is load-balanced across an array of servers. 
 
 * Jeremy Deane
-“Resource-Oriented Concurrent Processing
+[Resource-Oriented Concurrent Processing] (http://jeremydeane.net/articles/ResourceOrientedConcurrentProcessing.pdf)
 Comparing Java Concurrent Package, Scala Actors Package and Resource-Oriented concurrency options. 
-http://jeremydeane.net/articles/ResourceOrientedConcurrentProcessing.pdf
 
 * Brian Sletten
-NetKernel: Moving Beyond Java’s Concurrency
+[NetKernel: Moving Beyond Java’s Concurrency] (http://www.devx.com/Java/Article/39973)
 DevX.com
-http://www.devx.com/Java/Article/39973
+
 
 * Brian Sletten
 [REST for Java developers Part 3: NetKernel] (http://www.javaworld.com/article/2077983/soa/scripting-jvm-languages-rest-for-java-developers-part-3-netkernel.html)
 A next-generation environment where SOA meets multi-core
 JavaWorld.com
-
 
 * 1060research.com
 [Linear Scaling] (http://www.1060research.com/netkernel/scaling/)
@@ -177,6 +170,7 @@ Cutting Edge Computing, Trends in Computer Software and Strategy
 ### Quotes
 
 > “Myriad computational systems, both hardware and software, are organized as state-transition systems. Such a system evolves over time (or, computes) by continually changing state in response to one or more discrete stimuli (typically termed “inputs”). When in a “stable” situation, the system is in a well-defined one of its (finitely or infinitely many) states. At any such moment, in response to any valid stimulus, the system goes through some process, ending up in another “stable” situation, in some well-defined state." -- Arnold Rosenberg, U Massachusetts, Amherst. [The Pillars of Computation Theory. State, Encoding, Nondeterminism.] (http://www.springer.com/us/book/9780387096384) Springer, Universitext. 2010
+
 
 > "Modern-day software systems, even those that presumably function correctly, have a useful and effective shelf life orders of magnitude less than other engineering artifacts." --
 DARPA, BRASS BAA, April 2015
