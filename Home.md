@@ -3,7 +3,7 @@
 (http://www.1060research.com/resources/)
 * [Download NetKernel from GitHub](https://github.com/1060NetKernel/getting-started)
 
-_(The next two Links work best after installation from inside NetKernel)_
+_(The next two links work best after installation and from inside NetKernel)_
 * [Resource Oriented Computing in a Nutshell](http://docs.netkernel.org/book/view/book:roc:guide/doc:roc:nutshell)
 * [Tutorials & Video Guide]
 (http://docs.netkernel.org/book/view/book:tutorial:guide/doc:tutorial:title)
