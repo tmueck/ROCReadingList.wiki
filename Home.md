@@ -31,7 +31,7 @@ Diomidis Spinellis , Georgios Gousios, editors. O’Reilly, 2009
 (Synthesis Lectures on the Semantic Web: Theory and Technology) 
 Morgan & Claypool, 2013
 
-### Books you may like
+### Books for ROCers and Ubergeeks
 * [Flatland: A Romance of Many Dimensions] (http://www.amazon.com/Flatland-Romance-Dimensions-Thrift-Editions/dp/048627263X)
 * [The UNIX Hater's Handbook: The Best of UNIX-Haters On-line Mailing Reveals Why UNIX Must Die!] (http://www.amazon.com/The-UNIX-Haters-Handbook-UNIX-Haters/dp/1568842031)
 * [Data and Reality: A Timeless Perspective on Perceiving and Managing Information in Our Imprecise World] (http://www.amazon.com/Data-Reality-Perspective-Perceiving-Information/dp/1935504215), 3rd Edition.
