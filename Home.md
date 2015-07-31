@@ -31,8 +31,8 @@ Diomidis Spinellis , Georgios Gousios, editors. O’Reilly, 2009
 (Synthesis Lectures on the Semantic Web: Theory and Technology) 
 Morgan & Claypool, 2013
 
-### Readings recommended for ROCers and Ultra-Ubergeeks
-* [Flatland: A Romance of Many Dimensions] (http://www.amazon.com/Flatland-Romance-Dimensions-Thrift-Editions/dp/048627263X)
+### Reading for ROCers and Ultra-Ubergeeks
+* [Flatland: A Romance of Many Dimensions] (http://www.amazon.com/Flatland-Romance-Dimensions-Thrift-Editions/dp/048627263X) Edwin-A.-Abbott
 * [The UNIX Hater's Handbook: The Best of UNIX-Haters On-line Mailing Reveals Why UNIX Must Die!] (http://www.amazon.com/The-UNIX-Haters-Handbook-UNIX-Haters/dp/1568842031) Simson L. Garfinkel, Daniel Weise
 * [Data and Reality: A Timeless Perspective on Perceiving and Managing Information in Our Imprecise World] (http://www.amazon.com/Data-Reality-Perspective-Perceiving-Information/dp/1935504215), 3rd Edition. William Kent 
 * [Antifragile. Things that gain from disorder.] (http://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/) Nicholas Taleb
