@@ -169,6 +169,8 @@ Cutting Edge Computing, Trends in Computer Software and Strategy
 * [Flatland: A Romance of Many Dimensions] (http://www.amazon.com/Flatland-Romance-Dimensions-Thrift-Editions/dp/048627263X) Edwin A. Abbott
 * [The UNIX Hater's Handbook: The Best of UNIX-Haters On-line Mailing Reveals Why UNIX Must Die!] (http://www.amazon.com/The-UNIX-Haters-Handbook-UNIX-Haters/dp/1568842031) Simson L. Garfinkel, Daniel Weise
 * [Data and Reality: A Timeless Perspective on Perceiving and Managing Information in Our Imprecise World] (http://www.amazon.com/Data-Reality-Perspective-Perceiving-Information/dp/1935504215), 3rd Edition. William Kent 
+* [Lions' Commentary on Unix.]
+(http://www.amazon.com/Lions-Commentary-Unix-John/dp/1573980137) John Lions
 * [Antifragile. Things that gain from disorder.] (http://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/) Nicholas Taleb
 * [Concepts of Modern Mathematics.] (http://store.doverpublications.com/0486284247.html) Ian Stewart
 * [Hitchhiker's Guide to the Galaxy] (http://www.amazon.com/Hitchhikers-Guide-Galaxy-Douglas-Adams/dp/0345391802/ref=sr_1_1?ie=UTF8&qid=1438248005&sr=8-1&keywords=hitchhikers+guide+to+the+galaxy) Douglas Adams
