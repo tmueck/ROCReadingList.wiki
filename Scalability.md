@@ -5,8 +5,12 @@
 > Concurrent programming is hard because on the one hand there is not a single concurrency abstraction that fits all problems, and on the other hand the various different abstractions are rarely designed to be used in combination with each other. 
 
 -- Stefan Marr, Postdoc, Kepler Univ. 2014
+***
 
-_Due to the ROC abstraction, NetKernel load-balances software across CPU cores in the same way that a Web application is load-balanced across an array of servers. _
+
+Due to the ROC abstraction, NetKernel load-balances software across CPU cores in the same way that a Web application is load-balanced across an array of servers.
+***
+
 
 * Jeremy Deane
 [Resource-Oriented Concurrent Processing] (http://jeremydeane.net/articles/ResourceOrientedConcurrentProcessing.pdf)
