@@ -1,7 +1,7 @@
 from Tom Geudens' blog. 
 
 ## Mini series: back to the beginning
-* [hello word](http://practical-netkernel.blogspot.co.at/2013/10/back-to-beginning-hello-world.html)
+* [Hello word](http://practical-netkernel.blogspot.co.at/2013/10/back-to-beginning-hello-world.html)
 * [Spaces](http://practical-netkernel.blogspot.co.at/2013/11/back-to-beginning-spaces.html)
 * [Transports](http://practical-netkernel.blogspot.co.at/2013/11/back-to-beginning-transports.html)
 * [Mapper pattern](http://practical-netkernel.blogspot.co.at/2013/11/back-to-beginning-mapper-pattern.html)
