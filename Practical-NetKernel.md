@@ -15,3 +15,11 @@ a blog by Tom Geudens
 * [Accessible Accessors](http://practical-netkernel.blogspot.co.at/2012/01/accessible-accessors.html)
 * [Front page](http://practical-netkernel.blogspot.co.at/2012/01/front-page.html)
 * [Riding the Dromedary](http://practical-netkernel.blogspot.co.at/2012/01/riding-dromedary.html)
+* [Scaffolding](http://practical-netkernel.blogspot.co.at/2012/02/scaffolding.html)
+* [TRL](http://practical-netkernel.blogspot.co.at/2012/02/trl.html)
+* [Time of the tree](http://practical-netkernel.blogspot.co.at/2012/02/time-of-tree.html)
+* [Wayback machine](http://practical-netkernel.blogspot.co.at/2012_02_01_archive.html)
+*
+*
+*
+*
