@@ -1,5 +1,9 @@
 ## Services & Microservices
 
+* Jeremy Deane.
+[Resource Oriented Architecture] (http://www.soainstitute.org/resources/articles/resource-oriented-architecture)
+SOAInstitute.org
+
 * Mike Norman
 [NetKernel: Microservices with Enhanced Resource Binding](http://www.virtualizationpractice.com/netkernel-microservices-enhanced-resource-binding-26864/)
 The Virtualization Practice
@@ -17,10 +21,6 @@ Zen Slapped, Moments of enlightenment, delivered abruptly
 * Tony Butterfield.
 [Why Microservices and not Yoctoservices?] (http://durablescope.blogspot.co.at/2014/05/why-microservices-and-not-yoctoservices.html)
 Durable Scope
-
-* Jeremy Deane.
-[Resource Oriented Architecture] (http://www.soainstitute.org/resources/articles/resource-oriented-architecture)
-SOAInstitute.org
 
 * Brian Sletten.
 [REST for Java developers Part 3: NetKernel] (http://www.javaworld.com/article/2077983/soa/scripting-jvm-languages-rest-for-java-developers-part-3-netkernel.html)
