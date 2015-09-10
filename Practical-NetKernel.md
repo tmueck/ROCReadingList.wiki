@@ -1,10 +1,16 @@
 a blog by Tom Geudens
+
 2011
+***
+
 * [Templates](http://practical-netkernel.blogspot.co.at/2011/12/templates.html)
 * [Colon Eighty Eighty](http://practical-netkernel.blogspot.co.at/2011/12/eighty-eighty.html)
 * [It is not a toy](http://practical-netkernel.blogspot.co.at/2011/12/it-is-not-toy.html)
 * [Don't know much about technology](http://practical-netkernel.blogspot.co.at/2011/12/dont-know-much-about-technology.html)
+
 2012
+***
+
 * [Give me the tools](http://practical-netkernel.blogspot.co.at/2012/01/give-me-tools.html)
 * [Accessible Accessors](http://practical-netkernel.blogspot.co.at/2012/01/accessible-accessors.html)
 * [Front page](http://practical-netkernel.blogspot.co.at/2012/01/front-page.html)
