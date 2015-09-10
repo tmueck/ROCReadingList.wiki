@@ -2,7 +2,6 @@ links to Tom Geudens' blog posts; [or check out Tom's book](https://github.com/t
 
 > NetKernel is not difficult, merely different. While this age-old adagio is true, that does not help you if you're at the bottom of the learning curve and at the beginning of the journey. Therefore you'll find one practical tip, trick or small module here each week that will help you along.
 
-2011
 ***
 
 * [Templates](http://practical-netkernel.blogspot.co.at/2011/12/templates.html)
@@ -10,7 +9,6 @@ links to Tom Geudens' blog posts; [or check out Tom's book](https://github.com/t
 * [It is not a toy](http://practical-netkernel.blogspot.co.at/2011/12/it-is-not-toy.html)
 * [Don't know much about technology](http://practical-netkernel.blogspot.co.at/2011/12/dont-know-much-about-technology.html)
 
-2012
 ***
 
 * [Give me the tools](http://practical-netkernel.blogspot.co.at/2012/01/give-me-tools.html)
@@ -44,3 +42,5 @@ links to Tom Geudens' blog posts; [or check out Tom's book](https://github.com/t
 * [From TicTacToe to Connect 4](http://practical-netkernel.blogspot.co.at/2012/11/from-tic-tac-toe-to-connect-four.html)
 * [In memory of pds](http://practical-netkernel.blogspot.co.at/2012/11/in-memory-of-pds.html)
 * [Interesting times](http://practical-netkernel.blogspot.co.at/2012/12/interesting-times.html)
+
+***
