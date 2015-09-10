@@ -17,16 +17,6 @@ Diomidis Spinellis , Georgios Gousios, editors. O’Reilly, 2009
 (Synthesis Lectures on the Semantic Web: Theory and Technology) 
 Morgan & Claypool, 2013
 
-###[PragPub Magazine, January 2015](http://theprosegarden.com/contents-of-recent-issues/#01-15)
-
-* Tom Geudens. **Turning APIs into Resources.** 
-
-> APIs are strange beasts. No, I'm not talking about members of the _apis mellifera_ family (more commonly known as bees). APIs on the Internet are an attempt to create a programmable (read: machine accessible) 
-> web.
-
-> Whether or not this is a good attempt is not under discussion in this article. Any application that has to interact with the web (and what application doesn't these days) has to deal with them.
-
-
 ### Articles & White Papers
 
 * Dr. Peter Rodgers, Tony Butterfield, Randolph Kahle, Jeremy Deane
