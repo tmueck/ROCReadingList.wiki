@@ -8,3 +8,4 @@ The challenge for anyone embracing ROC is that this latter proposition is actual
 
 * [Part One](http://wiki.netkernel.org/wink/wiki/NetKernel/News/3/34/August_24th_2012#Resource_Oriented_Analysis_and_Design_-_Part_1)
 * [Part Two] (http://wiki.netkernel.org/wink/wiki/NetKernel/News/3/35/August_31st_2012#Resource_Oriented_Analysis_and_Design_-_Part_2)
+* [Part Three](http://wiki.netkernel.org/wink/wiki/NetKernel/News/3/36/September_7th_2012#Resource_Oriented_Analysis_and_Design_-_Part_3)
