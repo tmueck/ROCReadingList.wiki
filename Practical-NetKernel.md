@@ -1,5 +1,7 @@
 a blog by Tom Geudens
 
+NetKernel is not difficult, merely different. While this age-old adagio is true, that does not help you if you're at the bottom of the learning curve and at the beginning of the journey. Therefore you'll find one practical tip, trick or small module here each week that will help you along.
+
 2011
 ***
 
