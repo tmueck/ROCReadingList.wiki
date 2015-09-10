@@ -64,7 +64,6 @@ Mini Series - Back to the Beginning
 * [Transports](http://practical-netkernel.blogspot.co.at/2013/11/back-to-beginning-transports.html)
 * [Mapper pattern](http://practical-netkernel.blogspot.co.at/2013/11/back-to-beginning-mapper-pattern.html)
 * [Unit test](http://practical-netkernel.blogspot.co.at/2013/12/back-to-beginning-unit-test.html)
-* [Interesting times](http://practical-netkernel.blogspot.co.at/2013/12/interesting-times.html)
 * [Logging](http://practical-netkernel.blogspot.co.at/2014/01/back-to-beginning-logging.html)
 * [Context](http://practical-netkernel.blogspot.co.at/2014/01/back-to-beginning-context.html)
 * [Construct](http://practical-netkernel.blogspot.co.at/2014/03/back-to-beginning-construct.html)
@@ -75,5 +74,5 @@ Mini Series - Back to the Beginning
 * [ten](http://practical-netkernel.blogspot.co.at/2014/11/ten.html)
 
 ***
-
+* [Interesting times](http://practical-netkernel.blogspot.co.at/2013/12/interesting-times.html)
 * [Presenting KBOdata](http://practical-netkernel.blogspot.co.at/2014/06/presenting-kbodata.html)
