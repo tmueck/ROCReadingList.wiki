@@ -1,4 +1,4 @@
-links to Tom Geudens' blog posts
+links to Tom Geudens' blog posts; [or check out Tom's book](https://github.com/tmueck/ROCReadingList/wiki/Books-&-Articles)
 
 > NetKernel is not difficult, merely different. While this age-old adagio is true, that does not help you if you're at the bottom of the learning curve and at the beginning of the journey. Therefore you'll find one practical tip, trick or small module here each week that will help you along.
 
