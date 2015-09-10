@@ -1,6 +1,5 @@
-from Tom Geudens' blog. 
+Mini series "Back to the beginning" from Tom Geudens' blog [Practical NetKernel](http://practical-netkernel.blogspot.co.at) 
 
-## Mini series: back to the beginning
 * [Hello word](http://practical-netkernel.blogspot.co.at/2013/10/back-to-beginning-hello-world.html)
 * [Spaces](http://practical-netkernel.blogspot.co.at/2013/11/back-to-beginning-spaces.html)
 * [Transports](http://practical-netkernel.blogspot.co.at/2013/11/back-to-beginning-transports.html)
