@@ -21,3 +21,7 @@ links to Tom Geudens' blog posts
 * [TRL](http://practical-netkernel.blogspot.co.at/2012/02/trl.html)
 * [Time of the tree](http://practical-netkernel.blogspot.co.at/2012/02/time-of-tree.html)
 * [Wayback machine](http://practical-netkernel.blogspot.co.at/2012_02_01_archive.html)
+* [Five Step Tango](http://practical-netkernel.blogspot.co.at/2012/03/five-step-tango.html)
+* [What did you expect?](http://practical-netkernel.blogspot.co.at/2012/03/what-did-you-expect.html)
+* [Space listing](http://practical-netkernel.blogspot.co.at/2012/03/space-listing.html)
+* [Trouble shooting](http://practical-netkernel.blogspot.co.at/2012/03/troubleshooting.html)
