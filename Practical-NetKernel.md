@@ -19,7 +19,3 @@ a blog by Tom Geudens
 * [TRL](http://practical-netkernel.blogspot.co.at/2012/02/trl.html)
 * [Time of the tree](http://practical-netkernel.blogspot.co.at/2012/02/time-of-tree.html)
 * [Wayback machine](http://practical-netkernel.blogspot.co.at/2012_02_01_archive.html)
-*
-*
-*
-*
