@@ -4,4 +4,6 @@ To avoid regression to the monolith, its helpful to clearly distinguish the job 
 
 To keep it simple, the NetKernel plugin is based on a conceptual Pizza Model, in which our ultimate aim is to produce a perfect pizza - a production instance of NetKernel, configured with our tested application modules and any necessary additional Apposite-provided NetKernel modules.
 
-* [Pizza Model](http://wiki.netkernel.org/wink/wiki/NetKernel/News/5/12/October_3rd_2014)
+* **[Pizza Model](http://wiki.netkernel.org/wink/wiki/NetKernel/News/5/12/October_3rd_2014)**
+
+***
