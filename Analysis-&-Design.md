@@ -15,4 +15,8 @@ We've seen people with no experience of ROC rapidly develop and deploy to produc
 * [Part Five](http://wiki.netkernel.org/wink/wiki/NetKernel/News/3/38/September_21st_2012#Resource_Oriented_Analysis_and_Design_-_Part_5)
 * [Part Six](http://wiki.netkernel.org/wink/wiki/NetKernel/News/3/39/September_28th_2012#Resource_Oriented_Analysis_and_Design_-_Part_6)
 
+
+***
+
+
 NetKernel News, © 1060 Research ltd
