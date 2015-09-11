@@ -2,7 +2,7 @@
 
 **ROC is not difficult, just different.** 
 
-We've seen people with no experience of ROC rapidly develop and deploy to production massively scaled heavily loaded mission critical systems that "just work". " 
+We've seen people with no experience of ROC rapidly develop and deploy to production massively scaled heavily loaded mission critical systems that "just work".
 
 ##Tic-Tac-Toe Resource Model
 ![](http://resources.1060research.com/img/wiki/2012/08/ttt-game.png)
