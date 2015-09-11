@@ -1,6 +1,8 @@
 ## Resource Oriented Analysis and Design
 
-"People who have learned ROC will tell you "ROC is not difficult, just different". But over the last year I've seen a number of cases where developers immersed in state-of-the-art best practices for "coding" have spectacularly bounced off. Whilst equally, in the same time I've seen people with no experience of ROC rapidly develop and deploy to production massively scaled heavily loaded mission critical systems that "just work". " (NetKernel News, © 1060 Research ltd)
+"People who have learned ROC will tell you "ROC is not difficult, just different". But over the last year I've seen a number of cases where developers immersed in state-of-the-art best practices for "coding" have spectacularly bounced off. 
+
+Whilst equally, in the same time I've seen people with no experience of ROC rapidly develop and deploy to production massively scaled heavily loaded mission critical systems that "just work". " (NetKernel News, © 1060 Research ltd)
 
 ##Tic-Tac-Toe Resource Model
 ![](http://resources.1060research.com/img/wiki/2012/08/ttt-game.png)
