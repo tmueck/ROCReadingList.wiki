@@ -37,3 +37,9 @@
 > The digital computer may be thought of as an engine that dissipates energy in order to perform mathematical work. Is there a fundamental thermodynamic limit to the efficiency of such engines, independent of hardware?
 
 -- Charles H. Bennet, IBM Research 1982
+
+***
+
+> "UNIX is a lever for the intellect."
+
+-- John R. Mashey
