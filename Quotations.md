@@ -4,6 +4,8 @@
 
 -- Terry Winograd
 
+see also ["Beyond Programming Languages"] (http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.86.9347&rep=rep1&type=pdf)
+
 ***
 
 > Most software today is very much like an Egyptian pyramid with millions of bricks piled on top of each other, with no structural integrity, but just done by brute force and thousands of slaves.
