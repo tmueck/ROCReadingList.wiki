@@ -14,7 +14,7 @@ see also ["Beyond Programming Languages"] (http://citeseerx.ist.psu.edu/viewdoc/
 
 ***
 
-> This software transformation, whatever it is, is coming. It must come; because we sim- ply cannot keep piling complexity upon complexity. We need some new organizing principle that revamps the very foundations of the way we think about software and opens up vistas that will take us into the 22nd century.
+> This software transformation, whatever it is, is coming. It must come; because we simply cannot keep piling complexity upon complexity. We need some new organizing principle that revamps the very foundations of the way we think about software and opens up vistas that will take us into the 22nd century.
 
 -- Robert Cecil Martin, aka “Uncle Bob”
 
