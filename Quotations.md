@@ -1,6 +1,6 @@
 > A complex system that works is invariably found to have evolved from a simple system that worked. A complex system designed from scratch never works and cannot be patched up to make it work. You have to start over, beginning with a working simple system.
 
--- John Gall, ["The Systems Bible"] (The Systems Bible: The Beginner's Guide to Systems Large and Small)
+-- John Gall, ["The Systems Bible"] (http://www.amazon.com/The-Systems-Bible-Beginners-Guide/dp/0961825170)
 
 ***
 
