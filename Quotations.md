@@ -1,3 +1,9 @@
+> Modularity ... is to a technological economy what the devision of labor is to a manufacturing one.
+
+-- W. Brian Arthur, ["The Nature of Technology"] (http://books.simonandschuster.com/The-Nature-of-Technology/W-Brian-Arthur/9781416544067)
+
+***
+
 > In order to handle large systems over time, there needs to be a high level description of information ... a language which allows the uniform representation of information. Algorithms is one type of information that has to do with computations, but there are other types.
 
 > ... Computations need not be arranged in programs; they must be information, standing on their own, allowing the user to mix them at will, just like with any other type of information.
