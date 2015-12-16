@@ -1,3 +1,9 @@
+> A complex system that works is invariably found to have evolved from a simple system that worked. A complex system designed from scratch never works and cannot be patched up to make it work. You have to start over, beginning with a working simple system.
+
+-- John Gall, ["The Systems Bible"] (The Systems Bible: The Beginner's Guide to Systems Large and Small)
+
+***
+
 > Modularity ... is to a technological economy what the devision of labor is to a manufacturing one.
 
 -- W. Brian Arthur, ["The Nature of Technology"] (http://books.simonandschuster.com/The-Nature-of-Technology/W-Brian-Arthur/9781416544067)
